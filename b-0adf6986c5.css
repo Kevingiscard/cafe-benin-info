@@ -13,3 +13,23 @@ main{animation:cbm-view .3s ease-out backwards}
 .tile:active,[class*="card"]:active{transform:translateY(-1px) scale(.99)}
 @media (hover:hover){.tile:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(60,35,15,.16)}.chip:hover{transform:translateY(-1px)}.icon-btn:hover{transform:scale(1.06)}}
 }
+
+/* Typographie sobre : titres légers, équilibrés, sans italique ; échelle fixe. Polices, illustrations et couleurs inchangées. */
+:root{--t-xs:13px;--t-sm:15px;--t-md:17px;--t-lg:22px;--t-xl:clamp(26px,3.6vw,34px);--t-2xl:clamp(36px,6vw,64px)}
+h1,h2,h3,h4{font-weight:500;font-style:normal;text-wrap:balance;overflow-wrap:break-word}
+h1 em,h2 em,h3 em,h1 i,h2 i,h3 i{font-style:normal}
+h1,.hero h1,.chapter-hero h1{font-size:var(--t-2xl);line-height:1.1;letter-spacing:-.02em}
+h2{font-size:var(--t-xl);line-height:1.1;letter-spacing:-.02em}
+h3{letter-spacing:-.01em;line-height:1.2}
+main :is(p,li){line-height:1.6;text-wrap:pretty}
+.tile-desc{font-size:calc(.85rem - 1px)}
+.btn,.chip{font-size:calc(1rem - 1px)}
+.hero-search:focus-within{box-shadow:0 0 0 3px rgba(213,138,77,.35)}
+@media(max-width:640px){.hero-search input{min-height:52px}}
+main :is(h2,h3,h4),.chapter-hero :is(h2,h3),.hero :is(h2,h3){font-weight:500}
+main h1,.hero h1,.chapter-hero h1{font-weight:600}
+h1 :is(span,em,i){font-style:normal}
+
+/* plus court : références repliées, cartes d'accueil en rangée glissante (tout reste dans la page) */
+.refs-fold>summary{cursor:pointer;font-weight:500;padding:12px 0;min-height:44px;display:flex;align-items:center}
+@media(max-width:640px){.pm-grid{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;gap:1px}.pm-grid>.pm-card{scroll-snap-align:start}}
