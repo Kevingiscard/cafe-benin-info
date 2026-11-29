@@ -639,3 +639,17 @@
 /* ouvre le bloc des références quand on suit un renvoi (#ref-...) */
 (function(){function o(){var h=location.hash;if(!h)return;var e=document.getElementById(h.slice(1));var d=e&&e.closest&&e.closest("details");while(d){d.open=true;d=d.parentElement&&d.parentElement.closest("details")}if(e)e.scrollIntoView()}
 addEventListener("hashchange",o);addEventListener("DOMContentLoaded",o);document.addEventListener("click",function(ev){var a=ev.target.closest&&ev.target.closest('a[href^="#"]');if(a)setTimeout(o,0)})})();
+
+/* icônes SVG locales sur les boutons principaux (aucun texte retiré, aucune requête externe) */
+(function(){
+var P={download:'<path d="M12 4v10m0 0l-4-4m4 4l4-4M5 19h14"/>',save:'<path d="M5 4h11l3 3v13H5zM8 4v5h7V4M8 20v-6h8v6"/>',trash:'<path d="M5 7h14M10 4h4M7 7l1 13h8l1-13M10 11v6M14 11v6"/>',reset:'<path d="M5 12a7 7 0 1 0 2.2-5.1M5 4v4h4"/>',mail:'<path d="M4 6h16v12H4zM4 7l8 6 8-6"/>',check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',plus:'<path d="M12 5v14M5 12h14"/>',book:'<path d="M5 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H5zM19 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z"/>',search:'<circle cx="11" cy="11" r="6"/><path d="M16 16l4 4"/>',up:'<path d="M6 14l6-6 6 6"/>',down:'<path d="M6 10l6 6 6-6"/>',left:'<path d="M19 12H5m0 0l5-5m-5 5l5 5"/>',right:'<path d="M5 12h14m0 0l-5-5m5 5l-5 5"/>'};
+var R=[[/^Exporter/i,'download'],[/^Enregistrer/i,'save'],[/^(Effacer|Vider)/i,'trash'],[/^Réinitialiser/i,'reset'],[/^(Préparer le courriel|Envoyer)/i,'mail'],[/^Marquer comme lu/i,'check'],[/^(Contribuer|Proposer)/i,'plus'],[/^Lire /i,'book'],[/^Rechercher$/i,'search'],[/^Tout replier/i,'up'],[/^Tout déplier/i,'down'],[/^Étape précédente/i,'left'],[/^Étape suivante/i,'right']];
+function go(){
+ if(!document.getElementById('ico-style')){var s=document.createElement('style');s.id='ico-style';s.textContent='.btn .ico{width:1.1em;height:1.1em;margin-inline-end:.45em;vertical-align:-.2em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}@media print{.btn .ico{display:none}}';document.head.appendChild(s)}
+ document.querySelectorAll('button.btn,a.btn').forEach(function(b){
+  if(b.querySelector('.ico'))return;var t=(b.textContent||'').trim();
+  for(var i=0;i<R.length;i++){if(R[i][0].test(t)){b.insertAdjacentHTML('afterbegin','<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+P[R[i][1]]+'</svg>');break}}
+ });
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
