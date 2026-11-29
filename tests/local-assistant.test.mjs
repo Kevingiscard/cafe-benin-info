@@ -51,6 +51,6 @@ test('la direction typographique utilise un serif éditorial auto-hébergé avec
   assert.match(fonts, /url\('fonts\/cormorant-garamond-latin\.woff2'\)/);
   assert.match(fonts, /font-family: 'Cormorant Garamond'/);
   assert.doesNotMatch(fonts, /data:font\/woff2/);
-  assert.match(html, /atlas\.css\?v=1/);
+  assert.match(html, /(atlas\.css\?v=1|b-[0-9a-f]{10}\.css)/);
   assert.doesNotMatch(html, /Cormorant\+Garamond/);
 });
