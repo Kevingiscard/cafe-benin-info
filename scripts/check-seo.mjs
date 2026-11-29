@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const root = process.cwd();
-const origin = 'https://cafe-benin-info.edgeone.dev/';
+const origin = 'https://cafe-benin.pages.dev/';
 const pages = fs.readdirSync(root).filter(file => file.endsWith('.html') && file !== '404.html');
 const robots = fs.readFileSync(path.join(root, 'robots.txt'), 'utf8');
 const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
@@ -22,7 +22,7 @@ const required = [
 ];
 for (const page of pages) {
   const html = fs.readFileSync(path.join(root, page), 'utf8');
-  const pageOrigin = `${origin}${page === 'index.html' ? '' : page}`;
+  const pageOrigin = `${origin}${page === 'index.html' ? '' : page.replace(/\.html$/, '')}`;
   for (const [label, matcher] of required) {
     const effectiveMatcher = label === 'canonical' ? new RegExp(`<link rel="canonical" href="${pageOrigin}">`) : matcher;
     if (!effectiveMatcher.test(html)) fail(`${page}: élément SEO absent : ${label}`);

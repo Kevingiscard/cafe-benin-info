@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /api/
-Sitemap: https://cafe-benin-info.edgeone.dev/sitemap.xml
+Sitemap: https://cafe-benin.pages.dev/sitemap.xml

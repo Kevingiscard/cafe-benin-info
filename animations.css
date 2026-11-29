@@ -1,0 +1,55 @@
+/* Animations Café Bénin : décoratives, sans bibliothèque, désactivées si l'utilisateur réduit les animations. */
+@media (prefers-reduced-motion: no-preference) {
+  html.cb-anim { --cb-ease: cubic-bezier(.22,.8,.24,1); }
+
+  /* Apparitions au défilement */
+  html.cb-anim .cb-reveal { opacity: 0; transform: translate3d(0, 28px, 0); transition: opacity .8s var(--cb-ease), transform .8s var(--cb-ease); transition-delay: var(--cb-d, 0ms); }
+  html.cb-anim .cb-reveal.cb-in { opacity: 1; transform: none; }
+  html.cb-anim .cb-reveal.cb-left { transform: translate3d(-34px, 0, 0); }
+  html.cb-anim .cb-reveal.cb-left.cb-in { transform: none; }
+
+  /* Entrée du hero, ligne par ligne */
+  html.cb-anim .hero-text > * { animation: cb-rise .9s var(--cb-ease) both; }
+  html.cb-anim .hero-text > :nth-child(2) { animation-delay: .12s; }
+  html.cb-anim .hero-text > :nth-child(3) { animation-delay: .24s; }
+  html.cb-anim .hero-text > :nth-child(4) { animation-delay: .36s; }
+  html.cb-anim .hero-text > :nth-child(5) { animation-delay: .48s; }
+  html.cb-anim .hero-text > :nth-child(6) { animation-delay: .6s; }
+  @keyframes cb-rise { from { opacity: 0; transform: translate3d(0, 22px, 0); } to { opacity: 1; transform: none; } }
+
+  /* Vapeur de café */
+  .cb-fx { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; }
+  .hero .hero-text, .hero form, .hero input, .hero button, .hero a, .hero .hero-meta { position: relative; z-index: 2; }
+  .cb-steam { position: absolute; bottom: -10%; width: 90px; height: 240px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,246,232,.34), rgba(255,246,232,0)); filter: blur(14px); opacity: 0; animation: cb-steam 9s ease-in infinite; will-change: transform, opacity; }
+  @keyframes cb-steam { 0% { opacity: 0; transform: translate3d(0, 0, 0) scale(.6); } 18% { opacity: .75; } 60% { opacity: .4; transform: translate3d(var(--cb-sx, 20px), -48vh, 0) scale(1.15); } 100% { opacity: 0; transform: translate3d(calc(var(--cb-sx, 20px) * -1), -85vh, 0) scale(1.6); } }
+
+  /* Grains qui flottent */
+  .cb-bean { position: absolute; top: -8%; width: var(--cb-s, 18px); height: calc(var(--cb-s, 18px) * 1.35); border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: radial-gradient(ellipse at 35% 30%, #8a5a36, #3e2415 70%); box-shadow: inset 0 0 0 1px rgba(255,255,255,.06); opacity: 0; animation: cb-bean var(--cb-t, 16s) linear infinite; animation-delay: var(--cb-w, 0s); will-change: transform, opacity; }
+  .cb-bean::after { content: ""; position: absolute; left: 50%; top: 12%; bottom: 12%; width: 2px; margin-left: -1px; border-radius: 2px; background: rgba(0,0,0,.45); transform: rotate(8deg); }
+  @keyframes cb-bean { 0% { opacity: 0; transform: translate3d(0, 0, 0) rotate(0deg); } 10% { opacity: .85; } 90% { opacity: .75; } 100% { opacity: 0; transform: translate3d(var(--cb-x, 40px), 115vh, 0) rotate(var(--cb-r, 300deg)); } }
+
+  /* Titres : soulignement qui se dessine */
+  html.cb-anim h2.cb-reveal::after { content: ""; display: block; height: 3px; width: 0; margin-top: 10px; background: linear-gradient(90deg, #b9884a, #e3b878); border-radius: 3px; transition: width 1s var(--cb-ease) .25s; }
+  html.cb-anim h2.cb-reveal.cb-in::after { width: 72px; }
+
+  /* Micro-interactions */
+  .btn, button.btn { transition: transform .25s var(--cb-ease), box-shadow .25s ease, background-color .25s ease; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(60,35,15,.22); }
+  .btn:active { transform: translateY(0) scale(.97); }
+  html.cb-anim [class*="card"]:not(.cb-extra) { transition: transform .35s var(--cb-ease), box-shadow .35s ease; }
+  html.cb-anim [class*="card"]:not(.cb-extra):hover { transform: translateY(-5px); box-shadow: 0 14px 30px rgba(60,35,15,.18); }
+  html.cb-anim main a:not(.btn) { background-image: linear-gradient(currentColor, currentColor); background-size: 0 1px; background-position: 0 100%; background-repeat: no-repeat; transition: background-size .35s var(--cb-ease); }
+  html.cb-anim main a:not(.btn):hover { background-size: 100% 1px; }
+  details[open] > :not(summary) { animation: cb-open .5s var(--cb-ease); }
+  @keyframes cb-open { from { opacity: 0; transform: translate3d(0, -8px, 0); } to { opacity: 1; transform: none; } }
+  html.cb-anim .cb-pulse { animation: cb-pulse 2.6s ease-in-out infinite; }
+  @keyframes cb-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(185,136,74,.35); } 50% { box-shadow: 0 0 0 10px rgba(185,136,74,0); } }
+
+  /* Douceur au chargement */
+  html.cb-anim body { animation: cb-fade .6s ease both; }
+  @keyframes cb-fade { from { opacity: 0; } to { opacity: 1; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cb-fx { display: none !important; }
+}
+@media (max-width: 700px) { .cb-steam { width: 60px; height: 160px; } }
