@@ -781,3 +781,9 @@ function initHeadingIcons() {
 
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initHeadingIcons); else initHeadingIcons();
 })();
+
+;(function(){
+  var s=document.createElement("style");s.id="kit-home";
+  s.textContent='.hero h1 span{font-style:italic;color:#f0b25c}.hero-cta{margin:0 0 1rem}.btn.gold{display:inline-flex;align-items:center;min-height:44px;padding:0 1.25rem;border-radius:12px;background:#e8a04c;color:#2a1a10;font-weight:700;text-decoration:none;border:0}.btn.gold:hover{background:#f0b25c;color:#2a1a10}.tiles .tile{padding:10px;border-radius:calc(var(--radius,12px) + 10px);background:#f3e6d8;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 1px 2px -1px rgba(0,0,0,.06),0 2px 4px 0 rgba(0,0,0,.04);border-color:transparent}.tiles .tile img{border-radius:var(--radius,12px)}.tiles .tile .tile-text{border-radius:var(--radius,12px);background:#fff;margin-top:6px}@media (prefers-reduced-motion:no-preference){html.cb-anim .hero-text>*{animation:cb-rise .3s ease-out both}html.cb-anim .hero-text>:nth-child(2){animation-delay:.1s}html.cb-anim .hero-text>:nth-child(3){animation-delay:.2s}html.cb-anim .hero-text>:nth-child(4){animation-delay:.3s}html.cb-anim .hero-text>:nth-child(5){animation-delay:.4s}html.cb-anim .hero-text>:nth-child(6){animation-delay:.5s}}';
+  document.head.appendChild(s);
+})();
