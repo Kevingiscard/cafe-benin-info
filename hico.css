@@ -1,0 +1,12 @@
+/* Bandeau décoratif éditorial (data-hico) — motif SVG inline, aucun asset externe.
+   Utilise les variables de thème existantes avec repli ; n'écrase aucune règle. */
+.hico-band{position:relative;display:flex;align-items:center;justify-content:flex-end;gap:18px;margin:0 0 42px;padding:20px 24px;min-height:132px;border:1px solid var(--line,#ddcfbd);border-radius:18px;overflow:hidden;background:linear-gradient(135deg,var(--panel2,#eee4d6),var(--panel,#f5f0e7))}
+.hico-band::before{content:none!important;display:none!important}
+.hico-band .hico-rings{position:absolute;left:-56px;top:50%;transform:translateY(-50%);width:280px;height:280px;border-radius:50%;background:repeating-radial-gradient(circle at center,transparent 0 20px,color-mix(in srgb,var(--accent2,#d58a4d) 20%,transparent) 20px 22px);pointer-events:none}
+.hico-band .hico-art{position:relative;width:min(360px,58%);height:auto;color:var(--accent2,#d58a4d)}
+.hico-band .hico-leaf{fill:none;stroke:currentColor;stroke-width:2.4}
+.hico-band .hico-stem{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round}
+.hico-band .hico-cherry{fill:currentColor}
+.hico-band .hico-note{position:absolute;left:18px;bottom:12px;margin:0;max-width:46%;font-size:11px;line-height:1.4;color:var(--muted,#6a5e54)}
+@media(max-width:720px){.hico-band{min-height:104px;padding:14px 16px;margin-bottom:32px}.hico-band .hico-art{width:64%}.hico-band .hico-note{display:none}.hico-band .hico-rings{left:-70px;width:210px;height:210px}}
+@media(prefers-reduced-motion:reduce){.hico-band{scroll-behavior:auto}}
