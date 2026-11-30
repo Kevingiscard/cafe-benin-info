@@ -1,0 +1,94 @@
+{
+  "etat": "2026-11-30",
+  "avertissement": "Aucune source de ce registre ne nourrit une vente. Licences relevées sur les pages officielles citées, à revérifier avant tout usage commercial.",
+  "statuts": [
+    "AUTORISÉE",
+    "AUTORISÉE SOUS CONDITIONS",
+    "AUTORISATION À OBTENIR",
+    "INTERDITE À LA VENTE",
+    "EN ATTENTE DE VALIDATION JURIDIQUE"
+  ],
+  "sources": [
+    {
+      "id": "DATA-0001",
+      "nom": "FAOSTAT (FAO)",
+      "url": "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+      "licence": "CC BY 4.0 (politique de licence ouverte des bases statistiques de la FAO, 2025)",
+      "statut": "AUTORISÉE SOUS CONDITIONS",
+      "conditions": "Attribution obligatoire ; indiquer les modifications ; vérifier jeu par jeu avant vente",
+      "donnees_personnelles": "Non"
+    },
+    {
+      "id": "DATA-0002",
+      "nom": "Banque mondiale, Open Data",
+      "url": "https://data.worldbank.org/summary-terms-of-use",
+      "licence": "CC BY 4.0 sauf mention contraire dans les métadonnées de l’indicateur",
+      "statut": "AUTORISÉE SOUS CONDITIONS",
+      "conditions": "Attribution ; vérifier la mention propre à chaque indicateur",
+      "donnees_personnelles": "Non"
+    },
+    {
+      "id": "DATA-0003",
+      "nom": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+      "licence": "Réutilisation libre avec attribution (avis de droit d’auteur Eurostat)",
+      "statut": "AUTORISÉE SOUS CONDITIONS",
+      "conditions": "Attribution ; certains jeux ou publications peuvent avoir des restrictions",
+      "donnees_personnelles": "Non"
+    },
+    {
+      "id": "DATA-0004",
+      "nom": "data.gouv.fr (jeux de données publics français)",
+      "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2-0",
+      "licence": "Licence Ouverte 2.0 par défaut ; la licence réelle est propre à chaque jeu",
+      "statut": "AUTORISÉE SOUS CONDITIONS",
+      "conditions": "Mentionner la source et la date ; vérifier la licence de chaque jeu et l’absence de données personnelles",
+      "donnees_personnelles": "À vérifier par jeu"
+    },
+    {
+      "id": "DATA-0005",
+      "nom": "OMS, Observatoire mondial de la santé et publications",
+      "url": "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions",
+      "licence": "CC BY-NC-SA 3.0 IGO (usage non commercial)",
+      "statut": "INTERDITE À LA VENTE",
+      "conditions": "Lecture et citation seulement ; ne pas intégrer dans un produit payant",
+      "donnees_personnelles": "Non"
+    },
+    {
+      "id": "DATA-0006",
+      "nom": "Publications scientifiques en accès ouvert",
+      "url": "—",
+      "licence": "Variable selon chaque article",
+      "statut": "EN ATTENTE DE VALIDATION JURIDIQUE",
+      "conditions": "Licence à relever article par article ; citation seulement",
+      "donnees_personnelles": "Non"
+    },
+    {
+      "id": "DATA-0007",
+      "nom": "Institutions publiques béninoises",
+      "url": "—",
+      "licence": "Non vérifiée",
+      "statut": "EN ATTENTE DE VALIDATION JURIDIQUE",
+      "conditions": "Aucune licence ouverte confirmée ; ne rien intégrer à un produit vendu",
+      "donnees_personnelles": "À vérifier"
+    },
+    {
+      "id": "DATA-0008",
+      "nom": "Statistiques anonymes de ce site (compteur de pages, votes)",
+      "url": "confidentialite.html",
+      "licence": "Données propres de l’éditeur, agrégées",
+      "statut": "AUTORISÉE",
+      "conditions": "Seuil de petits effectifs à appliquer avant toute publication fine",
+      "donnees_personnelles": "Non"
+    },
+    {
+      "id": "DATA-0009",
+      "nom": "Données fournies par des partenaires ou par enquête",
+      "url": "—",
+      "licence": "Aucune donnée de ce type n’existe à ce jour",
+      "statut": "AUTORISATION À OBTENIR",
+      "conditions": "Contrat écrit et consentement avant toute collecte",
+      "donnees_personnelles": "Oui si collecte"
+    }
+  ]
+}
