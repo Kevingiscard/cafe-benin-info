@@ -787,3 +787,18 @@ if (document.readyState === "loading") document.addEventListener("DOMContentLoad
   s.textContent='.hero h1 span{font-style:italic;color:#f0b25c}.hero-cta{margin:0 0 1rem}.btn.gold{display:inline-flex;align-items:center;min-height:44px;padding:0 1.25rem;border-radius:12px;background:#e8a04c;color:#2a1a10;font-weight:700;text-decoration:none;border:0}.btn.gold:hover{background:#f0b25c;color:#2a1a10}.tiles .tile{padding:10px;border-radius:calc(var(--radius,12px) + 10px);background:#f3e6d8;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 1px 2px -1px rgba(0,0,0,.06),0 2px 4px 0 rgba(0,0,0,.04);border-color:transparent}.tiles .tile img{border-radius:var(--radius,12px)}.tiles .tile .tile-text{border-radius:var(--radius,12px);background:#fff;margin-top:6px}@media (prefers-reduced-motion:no-preference){html.cb-anim .hero-text>*{animation:cb-rise .3s ease-out both}html.cb-anim .hero-text>:nth-child(2){animation-delay:.1s}html.cb-anim .hero-text>:nth-child(3){animation-delay:.2s}html.cb-anim .hero-text>:nth-child(4){animation-delay:.3s}html.cb-anim .hero-text>:nth-child(5){animation-delay:.4s}html.cb-anim .hero-text>:nth-child(6){animation-delay:.5s}}';
   document.head.appendChild(s);
 })();
+
+/* Liens de pied de page : soutien, offres, registre et politiques (ajout sans retrait). */
+(() => {
+  const L = [['soutenir.html','Soutenir le projet'],['offres.html','Offres et services'],['registre-donnees.html','Registre des données'],['politique-contributions.html','Contributions'],['donnees-reutilisation.html','Collecte et réutilisation'],['propriete-intellectuelle.html','Propriété intellectuelle'],['conservation-securite.html','Conservation et sécurité']];
+  const go = () => {
+    const rgpd = document.querySelector('.footer a[href="rgpd.html"]');
+    if (rgpd && !document.querySelector('.footer a[href="soutenir.html"]')) {
+      let after = rgpd;
+      for (const [h, t] of L) { const a = document.createElement('a'); a.href = h; a.textContent = t; after.after(a); after = a; }
+    }
+    const k = document.querySelector('.support-link[href*="ko-fi.com"]');
+    if (k && document.querySelector('.footer a[href="soutenir.html"]')) { k.setAttribute('href', 'soutenir.html'); k.removeAttribute('target'); k.removeAttribute('rel'); }
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
