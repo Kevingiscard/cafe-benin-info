@@ -710,7 +710,7 @@ function iconFor(text, tag) {
 }
 function build() {
   const svg = (inner) => `url("data:image/svg+xml;utf8,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>${inner}</svg>`)}")`;
-  let css = '[data-hico]::before{content:"";display:inline-block;width:.95em;height:.95em;margin-inline-end:.45em;vertical-align:-.1em;background:currentColor;opacity:.72;-webkit-mask:var(--hico) center/contain no-repeat;mask:var(--hico) center/contain no-repeat}h1[data-hico]::before{width:.8em;height:.8em;vertical-align:-.04em}h3[data-hico]::before{width:.9em;height:.9em}h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}td,th,time,output{font-variant-numeric:tabular-nums}main img{outline:1px solid rgba(0,0,0,.1);outline-offset:-1px}@media (prefers-reduced-motion:no-preference){button:not(:disabled):active,a.btn:active,.btn:not(:disabled):active{scale:.96}}@media print{[data-hico]::before{display:none}}[data-hico-block]::before{float:left;margin-top:.15em}';
+  let css = '[data-hico]::before{content:"";display:inline-block;width:.95em;height:.95em;margin-inline-end:.45em;vertical-align:-.1em;background:currentColor;opacity:.72;-webkit-mask:var(--hico) center/contain no-repeat;mask:var(--hico) center/contain no-repeat}h1[data-hico]::before{width:.8em;height:.8em;vertical-align:-.04em}h3[data-hico]::before{width:.9em;height:.9em}h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}td,th,time,output{font-variant-numeric:tabular-nums}main img{outline:1px solid rgba(0,0,0,.1);outline-offset:-1px}@media (prefers-reduced-motion:no-preference){:where(button,.btn){transition-property:scale,color,background-color,border-color,box-shadow,transform,opacity;transition-duration:150ms;transition-timing-function:ease-out}}@media (prefers-reduced-motion:no-preference){button:not(:disabled):active,a.btn:active,.btn:not(:disabled):active{scale:.96}}@media print{[data-hico]::before{display:none}}[data-hico-block]::before{float:left;margin-top:.15em}';
   for (const [name, inner] of Object.entries(ICONS)) css += `[data-hico="${name}"]{--hico:${svg(inner)}}`;
   return css;
 }
@@ -738,6 +738,23 @@ function applyLeaves(scope) {
     el.setAttribute("data-hico-block", "");
   });
 }
+
+function hoverOnly(){
+  try{
+    for(var si=0;si<document.styleSheets.length;si++){
+      var sh=document.styleSheets[si],rules;
+      try{rules=sh.cssRules}catch(e){continue}
+      if(!rules||sh.ownerNode&&sh.ownerNode.id==="heading-icons")continue;
+      for(var i=rules.length-1;i>=0;i--){
+        var r=rules[i];
+        if(r.type===1&&/:hover/.test(r.selectorText)){
+          var css=r.cssText;
+          try{sh.deleteRule(i);sh.insertRule("@media (hover:hover){"+css+"}",i)}catch(e){}
+        }
+      }
+    }
+  }catch(e){}
+}
 function apply() {
   const scope = document.querySelector("main") || document.body;
   scope.querySelectorAll("h1,h2,h3").forEach(function(h){
@@ -754,6 +771,7 @@ function initHeadingIcons() {
   style.id = "heading-icons";
   style.textContent = build();
   document.head.appendChild(style);
+  hoverOnly(); window.addEventListener("load", hoverOnly);
   let queued = false;
   const run = function(){ queued = false; apply(); };
   const schedule = function(){ if (!queued) { queued = true; requestAnimationFrame(run); } };
