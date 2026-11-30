@@ -710,8 +710,8 @@ function iconFor(text, tag) {
 }
 function build() {
   const svg = (inner) => `url("data:image/svg+xml;utf8,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'>${inner}</svg>`)}")`;
-  let css = '[data-ico]::before{content:"";display:inline-block;width:.95em;height:.95em;margin-inline-end:.45em;vertical-align:-.1em;background:currentColor;opacity:.72;-webkit-mask:var(--ico) center/contain no-repeat;mask:var(--ico) center/contain no-repeat}h1[data-ico]::before{width:.8em;height:.8em;vertical-align:-.04em}h3[data-ico]::before{width:.9em;height:.9em}h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}td,th,time,output{font-variant-numeric:tabular-nums}main img{outline:1px solid rgba(0,0,0,.1);outline-offset:-1px}@media (prefers-reduced-motion:no-preference){button:not(:disabled):active,a.btn:active,.btn:not(:disabled):active{scale:.96}}@media print{[data-ico]::before{display:none}}[data-ico-block]::before{float:left;margin-top:.15em}';
-  for (const [name, inner] of Object.entries(ICONS)) css += `[data-ico="${name}"]{--ico:${svg(inner)}}`;
+  let css = '[data-hico]::before{content:"";display:inline-block;width:.95em;height:.95em;margin-inline-end:.45em;vertical-align:-.1em;background:currentColor;opacity:.72;-webkit-mask:var(--hico) center/contain no-repeat;mask:var(--hico) center/contain no-repeat}h1[data-hico]::before{width:.8em;height:.8em;vertical-align:-.04em}h3[data-hico]::before{width:.9em;height:.9em}h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}td,th,time,output{font-variant-numeric:tabular-nums}main img{outline:1px solid rgba(0,0,0,.1);outline-offset:-1px}@media (prefers-reduced-motion:no-preference){button:not(:disabled):active,a.btn:active,.btn:not(:disabled):active{scale:.96}}@media print{[data-hico]::before{display:none}}[data-hico-block]::before{float:left;margin-top:.15em}';
+  for (const [name, inner] of Object.entries(ICONS)) css += `[data-hico="${name}"]{--hico:${svg(inner)}}`;
   return css;
 }
 const LEAF = "p,span,div,label,dt,legend,small,li";
@@ -725,26 +725,26 @@ function leafIcon(el, text) {
 }
 function applyLeaves(scope) {
   scope.querySelectorAll(LEAF).forEach(function(el){
-    if (el.hasAttribute("data-ico") || el.children.length > 0 || el.closest("[role=dialog],[aria-modal],nav,button,a,summary,[data-no-ico]")) return;
+    if (el.hasAttribute("data-hico") || el.children.length > 0 || el.closest("[role=dialog],[aria-modal],nav,button,a,summary,[data-no-ico]")) return;
     if (el.querySelector("svg") || (el.previousElementSibling&&el.previousElementSibling.tagName) === "svg") return;
     const text = (el.textContent || "").trim();
     if (!text) return;
     const n = leafIcon(el, text);
-    if (n) el.setAttribute("data-ico", n);
+    if (n) el.setAttribute("data-hico", n);
   });
   scope.querySelectorAll("[role=alert],[role=status]").forEach(function(el){
-    if (el.hasAttribute("data-ico") || el.querySelector("svg") || el.closest("[data-no-ico]") || (el.textContent || "").trim().length < 3) return;
-    el.setAttribute("data-ico", "info");
-    el.setAttribute("data-ico-block", "");
+    if (el.hasAttribute("data-hico") || el.querySelector("svg") || el.closest("[data-no-ico]") || (el.textContent || "").trim().length < 3) return;
+    el.setAttribute("data-hico", "info");
+    el.setAttribute("data-hico-block", "");
   });
 }
 function apply() {
   const scope = document.querySelector("main") || document.body;
   scope.querySelectorAll("h1,h2,h3").forEach(function(h){
-    if (h.hasAttribute("data-ico") || h.closest("[role=dialog],[aria-modal],nav,[data-no-ico]")) return;
+    if (h.hasAttribute("data-hico") || h.closest("[role=dialog],[aria-modal],nav,[data-no-ico]")) return;
     const text = (h.textContent || "").trim();
     if (!text) return;
-    h.setAttribute("data-ico", iconFor(text, h.tagName));
+    h.setAttribute("data-hico", iconFor(text, h.tagName));
   });
   applyLeaves(scope);
 }
