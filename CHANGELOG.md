@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-01 — Lien unique, corrections d'audit et fiabilité
+- Adresse officielle unique : https://cafe-benin.pages.dev/ (Cloudflare Pages). README et DEPLOYMENT_STATUS alignés ; l'ancienne adresse Vercel redirige en permanence ; la copie Tencent EdgeOne est décrite comme historique, plus présentée comme officielle.
+- 23 liens GitHub corrigés (github.com/cafebenin/cafe-benin-info) ; LinkedIn retiré de la Biographie, remplacé par TikTok @cafedubenin, ajouté aussi en pied de page et dans la section Contribuer.
+- CaféBot : l'anti-spam ne bloque plus un envoi rapide légitime (attente automatique de 1,2 s au lieu d'un message d'erreur) et le champ piège est vidé dès qu'un champ visible est touché (autoremplissage mobile). Envoi réel testé bout en bout.
+- Dictionnaire : 125 fiches sans source affichent « Source à retrouver », les 95 fiches partielles affichent leur niveau réel ; aucune entrée supprimée (310 au total).
+- Dictionnaire : lots de fiches sourcées (Dégustation WCR/SCA, Qualité SCA/ISO 4072, Torréfaction, Méthodologie CDC/Cochrane/OCEBM/NAS) portant le total à 185 fiches avec sources.
+- Recettes : annonce corrigée de « 8 fiches » à « 5 fiches », conformément au contenu réel.
+- Workflow Tencent COS passé en manuel (déploiement abandonné, secrets absents) ; plus d'échec à chaque push.
+- claims.json : la source FAOSTAT (55,13 t, drapeau E) documente désormais l'absence d'empreinte sha256 et d'archive (fichier interactif non figé).
+- Correctif menu mobile : panneau fonctionnel de 980 à 1279 px (iPad paysage).
+
+## 2026-11-30 — Pages de transparence et CaféBot
+- Nouvelles pages : Soutenir, Offres, Registre des données, Politique de contributions, Réutilisation des données, Propriété intellectuelle, Conservation et sécurité.
+- Registre de traitements, checklist sécurité et rapport de conformité dans docs/ ; registre de données en JSON.
+- CaféBot : envoi volontaire d'une question à l'équipe via Web3Forms (consentement explicite, sections Confidentialité et RGPD).
+- Animations : cascade douce, sorties 150 ms, mouvement réduit respecté ; bannière Hico ; prénom de l'éditeur remplacé par « l'équipe Café Bénin » sur les pages du site.
+- Recettes enrichies ; pages debuter, questions, nouveautes, biographie, preuves, benin-en et tools-en retravaillées.
+
+
 ## 2026-11-09 - Encyclopédie de référence
 - Page À propos premium avec signature claire de Kevin Giscard (consultant IA & expert digital)
 - Explorer enrichi : 10 chapitres détaillés avec descriptions approfondies et liens directs
