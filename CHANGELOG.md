@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-02 — Audit Mistral : vérifications et ajouts
+- Sitemap contrôlé : les 51 URL sont valides, aucune n'est cassée par un retour à la ligne (mentions-legales et chapitre-extraction-en répondent en 200). Rien à corriger.
+- Page anglaise : la phrase « les chapitres liés restent en français » était obsolète — neuf chapitres ont une version anglaise ; la page les liste et les relie désormais.
+- Observatoire : la série béninoise FAOSTAT (2021-2024, drapeau E) est téléchargeable en CSV ; l'étape suivante est documentée (demande de la série café nationale à la DSA et à l'INStaD).
+
 ## 2026-12-01 — Lien unique, corrections d'audit et fiabilité
 - Adresse officielle unique : https://cafe-benin.pages.dev/ (Cloudflare Pages). README et DEPLOYMENT_STATUS alignés ; l'ancienne adresse Vercel redirige en permanence ; la copie Tencent EdgeOne est décrite comme historique, plus présentée comme officielle.
 - 23 liens GitHub corrigés (github.com/cafebenin/cafe-benin-info) ; LinkedIn retiré de la Biographie, remplacé par TikTok @cafedubenin, ajouté aussi en pied de page et dans la section Contribuer.
