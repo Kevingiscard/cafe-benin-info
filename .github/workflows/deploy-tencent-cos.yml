@@ -1,8 +1,9 @@
 name: Deploy Café Bénin to Tencent COS
 
+# Déploiement Tencent COS abandonné (paiement à l'usage refusé) : workflow conservé en manuel uniquement.
+# Le site officiel est servi par Cloudflare Pages (https://cafe-benin.pages.dev/) ; la copie historique reste sur EdgeOne.
+# Secrets absents (TENCENT_CLOUD_SECRET_ID/KEY, COS_BUCKET, COS_REGION) : ne pas relancer sans décision explicite.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
