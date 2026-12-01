@@ -3,7 +3,7 @@
 <head>
 <meta name="msvalidate.01" content="7E1BA47ED5B077F226836188F11D7C63" />
 <meta name="google-site-verification" content="-CYWFJ0SEkkEKw8A1eyTnX9I_FdBaDNNV6SeMuLlq9k" />
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://gc.zgo.at; connect-src 'self' https://cafe-benin.goatcounter.com; base-uri 'self'; form-action 'self' mailto:">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://gc.zgo.at; connect-src 'self' https://cafe-benin.goatcounter.com https://api.web3forms.com; base-uri 'self'; form-action 'self' mailto:">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>!function(){try{var e=localStorage.getItem('cb-theme'),t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=e||t}catch(e){document.documentElement.dataset.theme='light'}}()</script>
 <title>Café Bénin — Encyclopédie et atlas du café</title>
@@ -23,7 +23,7 @@
 <link rel="canonical" href="https://cafe-benin.pages.dev/">
 <link rel="manifest" href="site.webmanifest">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" as="font" type="font/woff2" href="fonts/dm-sans-latin.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/cormorant-garamond-latin.woff2" crossorigin><link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="b-86d791fc45.css">
+<link rel="preload" as="font" type="font/woff2" href="fonts/dm-sans-latin.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/cormorant-garamond-latin.woff2" crossorigin><link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="b-86d791fc45.css"><link rel="stylesheet" href="ask-kevin.css">
 
 
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Café Bénin", "url": "https://cafe-benin.pages.dev/", "inLanguage": "fr-FR", "description": "Encyclopédie documentaire francophone du café, avec un dossier Bénin et Afrique."}</script>
@@ -139,7 +139,7 @@
   <div class="container">
     <details class="acc bot-acc"><summary id="bot-title">CaféBot local : poser une question</summary>
     <div class="acc-body">
-      <p class="muted small">Assistant documentaire à règles locales : pas de compte, pas de clé API, aucune question transmise à un service distant. Ce n’est pas un modèle génératif. <a href="sources.html">Méthode et limites</a></p>
+      <p class="muted small">Assistant documentaire à règles locales : pas de compte, pas de clé API, aucune question transmise à un service distant, sauf si vous choisissez vous-même de l’envoyer à l’équipe Café Bénin quand le bot n’a pas de réponse. Ce n’est pas un modèle génératif. <a href="sources.html">Méthode et limites</a></p>
       <div class="bot-panel">
         <div id="bot-log" class="chat-log" role="log" aria-live="polite" aria-label="Conversation avec CaféBot">
           <div class="chat assistant"><small>CaféBot local</small><p>Bonjour. Je peux vous orienter sur les espèces, les procédés post-récolte, la torréfaction, l’extraction, la dégustation et le dossier Bénin.</p></div>
@@ -167,6 +167,7 @@
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="dictionary-v4.js" defer></script>
 <script src="local-assistant.js" defer></script>
+<script src="ask-kevin.js" defer></script>
 <script src="app.js" defer></script>
 <div id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="cookie-title" hidden><div><h2 id="cookie-title">Respecter votre choix</h2><p>Le site utilise le stockage local nécessaire aux préférences. Une mesure d’audience sans cookie (GoatCounter) compte les pages vues ; voir la page Confidentialité. <a href="rgpd.html">Lire la page RGPD</a>.</p><p id="cookie-status" class="sr-only" aria-live="polite"></p><div id="cookie-settings-panel" class="cookie-settings" hidden><label><input type="checkbox" checked disabled name="essential-preferences" id="essential-preferences"> <span>Préférences essentielles — actives pour mémoriser votre choix.</span></label><label><input id="analytics-choice" type="checkbox" name="analytics-choice"> <span>Mesure d’audience GoatCounter : facultative, sans cookie, activée seulement si vous l’acceptez.</span></label></div></div><div class="cookie-actions"><button id="cookies-essential" class="btn primary" type="button">Continuer sans analytics</button><button id="cookies-settings" class="btn" type="button">Choisir</button><button id="cookies-analytics" class="btn" type="button">Autoriser la mesure</button></div></div><button id="cookie-reset" class="cookie-preferences" type="button">Préférences cookies</button><script src="cookie-consent.js?v=2" defer></script>
 <script src="stats-v2.js" defer></script>
