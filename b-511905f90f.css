@@ -38,3 +38,6 @@ h1 :is(span,em,i){font-style:normal}
 /* plus court : références repliées, cartes d'accueil en rangée glissante (tout reste dans la page) */
 .refs-fold>summary{cursor:pointer;font-weight:500;padding:12px 0;min-height:44px;display:flex;align-items:center}
 @media(max-width:640px){.pm-grid{display:grid;grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-x:contain;gap:1px}.pm-grid>.pm-card{scroll-snap-align:start}}
+
+/* Correctif menu mobile 980-1279px (ex. iPad paysage) : le bouton menu est visible jusqu a 1280px, le panneau doit fonctionner sur toute cette plage. */
+@media (min-width:980px) and (max-width:1279px){.mobile-nav{display:block;position:fixed;inset:0;z-index:850;padding:6.5rem clamp(1.25rem,6vw,3rem) 2rem;background:var(--color-bg,var(--bg));transform:translateX(104%);transition:transform .25s ease,visibility .25s;overflow-y:auto;visibility:hidden}.mobile-nav.open{transform:translateX(0);visibility:visible}.mobile-link{display:block;color:var(--color-text,var(--text));text-decoration:none;font-size:1.25rem;font-weight:600;padding:.9rem 0;border-bottom:1px solid var(--border,var(--line))}body.menu-open{overflow:hidden}}
