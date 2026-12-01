@@ -66,7 +66,7 @@
     ['dictionnaire.html', 'Vocabulaire complet du café', 'Rechercher, trier et parcourir le vocabulaire complet du café, organisé par science, botanique, culture, transformation, torréfaction, extraction, dégustation et filière.', ['dictionnaire','vocabulaire','glossaire','terme']],
     ['sources.html', 'Sources et contribuer', 'Consulter la méthode éditoriale, les sources de départ, les crédits visuels et contribuer une correction ou une référence à Café Bénin.', ['source','référence','contribuer']],
     ['professionnels.html', 'Espace professionnel', 'Espace professionnel Café Bénin : observatoire, annuaire vérifié, bulletin de veille, données agrégées, formation et mise en relation.'],
-    ['a-propos.html', 'À propos du projet', 'À propos de Kevin Giscard et du projet Café Bénin : mission documentaire, principes éditoriaux, transparence et liens publics.'],
+    ['a-propos.html', 'À propos du projet', 'À propos de l’éditeur et du projet Café Bénin : mission documentaire, principes éditoriaux, transparence et liens publics.'],
   ];
 
   // Texte intégral des pages (content-index.js, 68 Ko) chargé en arrière-plan :
