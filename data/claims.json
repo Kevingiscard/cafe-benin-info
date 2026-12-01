@@ -1,28 +1,182 @@
 {
- "updated": "2026-11-29",
- "note": "Registre des affirmations chiffrées du Dossier Bénin. Chaque ligne reprend ce qui est écrit dans benin.html. Les valeurs ne sont jamais modifiées automatiquement : un changement passe par une relecture humaine.",
- "documents": {
-  "oic": {"label":"OIC, ICC-114-5 (2015)","url":"https://www.ico.org/documents/cy2014-15/icc-114-5e-overview-coffee-sector-africa.pdf","sha256":"48eced4e2cb560bb021a735d72567efb0168dd697c4781a145779046f6291ec5","hashed":"2026-11-29","archive":null},
-  "decret": {"label":"Décret n° 2001-351 (Secrétariat général du gouvernement)","url":"https://sgg.gouv.bj/doc/decret-2001-351/download","sha256":"43988db1764736e3f2ac420ce72124c66b39ed2255d52050e17cf80b8fca7444","hashed":"2026-11-29","archive":null},
-  "faostat": {"label":"FAOSTAT, QCL, café vert, Bénin (fichier du 31 décembre 2025)","url":"https://www.fao.org/faostat/fr/#data/QCL","sha256":null,"hashed":null,"archive":null},
-  "lanatayaise": {"label":"Lanatayaise (2026), page indisponible depuis novembre 2026","url":"https://lanatayaise.com/production-du-cacao-et-du-cafe-un-programme-cooperatif-lance-pour-developper-la-filiere-au-centre-et-au-nord-du-benin/","sha256":null,"hashed":null,"archive":null}
- },
- "claims": [
-  {"id":"oic-1970","text":"Production moyenne du Bénin : 18 000 sacs de 60 kg dans les années 1970.","value":"18 000","unit":"sacs de 60 kg","scope":"Bénin, moyenne de la décennie 1970","level":"institutionnelle","doc":"oic","where":"annexe, tableau 1"},
-  {"id":"oic-1980","text":"Production moyenne du Bénin : 33 000 sacs de 60 kg dans les années 1980 (environ 1 980 t, calcul du site).","value":"33 000","unit":"sacs de 60 kg","scope":"Bénin, moyenne de la décennie 1980","level":"institutionnelle","doc":"oic","where":"annexe, tableau 1"},
-  {"id":"oic-zero","text":"Aucune production enregistrée dans les années 1990, 2000 et en 2013/14 (estimation). Un 0 peut être un arrondi ou une absence d'enregistrement.","value":"0","unit":"milliers de sacs","scope":"Bénin, années 1990, 2000, 2013/14","level":"institutionnelle","doc":"oic","where":"annexe, tableau 1"},
-  {"id":"oic-producteurs","text":"8 000 producteurs, tous en petites exploitations, et 15 000 ha de café. Estimations publiées en 2015, année d'observation non précisée.","value":"8 000 producteurs ; 15 000 ha","unit":"producteurs ; hectares","scope":"Bénin, estimation publiée en 2015","level":"institutionnelle","doc":"oic","where":"annexe, tableau 3"},
-  {"id":"decret-1960","text":"De 1960 à 1972, environ 10 000 t exportées sur 5 000 ha.","value":"10 000","unit":"t exportées","scope":"Bénin, 1960-1972","level":"officielle-historique","doc":"decret","where":"pages 2 et 3"},
-  {"id":"decret-1972","text":"De 1972 à 1993, des plantations passées de 5 000 à 600 ha pour environ 150 t par an.","value":"600","unit":"ha (environ 150 t/an)","scope":"Bénin, 1972-1993","level":"officielle-historique","doc":"decret","where":"pages 2 et 3"},
-  {"id":"decret-1997","text":"78,5 ha de nouvelles plantations de 1997 à 1999 ; regain d'intérêt de 2 000 producteurs depuis 1994.","value":"78,5","unit":"ha","scope":"Bénin, 1997-1999","level":"officielle-historique","doc":"decret","where":"pages 2 et 3"},
-  {"id":"decret-exports","text":"Exportations contrôlées : 32,6 t (1991), 49,5 t (1992), 234,3 t (1993), 100,2 t (1994), 120 t (1995), 1 850,8 t (1996), 1 144,0 t (1997). Les écarts de 1996 et 1997 sont attribués à la contrebande de production de pays voisins : ce ne sont pas des volumes produits au Bénin.","value":"1 850,8 (1996) ; 1 144,0 (1997)","unit":"t exportées","scope":"Bénin, 1991-1997, exportations contrôlées","level":"officielle-historique","doc":"decret","where":"pages 2 et 3"},
-  {"id":"decret-potentiel","text":"Plus de 700 000 ha de zones favorables (97 % dans les départements du Sud). Potentiel estimé en 2001, pas une surface cultivée.","value":"> 700 000","unit":"ha","scope":"Bénin, potentiel estimé en 2001","level":"officielle-historique","doc":"decret","where":"pages 2 et 3"},
-  {"id":"faostat-2024","text":"55,13 t de café vert en 2024 (55,00 en 2021, 55,30 en 2022, 55,09 en 2023), sur 284 ha récoltés, soit 194,5 kg/ha. Chaque valeur 2016-2024 porte le drapeau E : valeur estimée, non statistique nationale déclarée.","value":"55,13","unit":"t de café vert","scope":"Bénin, 2024","level":"estimée","doc":"faostat","where":"fichier QCL du 31 décembre 2025","confirmation":"Non confirmée par la Direction de la Statistique Agricole (rapports 2023-2024 et 2024-2025 relus : pas de série café)."},
-  {"id":"promoteurs-2026","text":"Selon les promoteurs (Association IBILE, Coopérative Cacao-Café Bénin), plus de 300 producteurs engagés et plus de 80 000 plants disponibles (annonce du 26 juin 2026).","value":"> 300 producteurs ; > 80 000 plants","unit":"producteurs ; plants","scope":"Centre et Nord du Bénin, déclaration du 26 juin 2026","level":"à confirmer","doc":"lanatayaise","where":"article cité (page indisponible)","confirmation":"Déclarations des promoteurs, sans confirmation indépendante."}
- ],
- "disagreements": [
-  {"id":"oic-vs-decret","title":"OIC et décret sur les années 1990","a":"L'OIC n'enregistre aucune production dans les années 1990 (moyenne décennale en milliers de sacs).","b":"Le décret de 2001 décrit une activité réelle : environ 150 t par an sur près de 600 ha et des exportations contrôlées.","reading":"Le site ne conclut pas à une contradiction : les deux sources ne mesurent pas la même chose, et un 0 de l'OIC peut être un arrondi ou une absence d'enregistrement. On retient que le décret atteste une activité caféière que l'OIC n'enregistre pas à son niveau d'arrondi.","claims":["oic-zero","decret-1972"]},
-  {"id":"faostat-vs-national","title":"FAOSTAT (55 t) sans confirmation nationale","a":"FAOSTAT donne environ 55 t de café vert par an sur 2021-2024, toutes marquées valeurs estimées.","b":"Les rapports de la Direction de la Statistique Agricole relus (campagnes 2023-2024 et 2024-2025) ne contiennent pas de série café.","reading":"Ce n'est pas une contradiction : l'absence de série nationale ne confirme pas et n'infirme pas l'estimation de la FAO. Elle ne permet pas de conclure à une production nulle. La confirmation reste à trouver.","claims":["faostat-2024"]},
-  {"id":"deux-reprises","title":"Deux articles, une seule annonce","a":"Lanatayaise et Lalibori rapportent le même programme coopératif le 26 juin 2026.","b":"Agri Impact couvre le même programme (20 août 2026).","reading":"Les chiffres viennent des promoteurs. Deux reprises d'une même annonce ne font pas deux confirmations indépendantes.","claims":["promoteurs-2026"]}
- ]
+  "updated": "2026-11-29",
+  "note": "Registre des affirmations chiffrées du Dossier Bénin. Chaque ligne reprend ce qui est écrit dans benin.html. Les valeurs ne sont jamais modifiées automatiquement : un changement passe par une relecture humaine.",
+  "documents": {
+    "oic": {
+      "label": "OIC, ICC-114-5 (2015)",
+      "url": "https://www.ico.org/documents/cy2014-15/icc-114-5e-overview-coffee-sector-africa.pdf",
+      "sha256": "48eced4e2cb560bb021a735d72567efb0168dd697c4781a145779046f6291ec5",
+      "hashed": "2026-11-29",
+      "archive": null
+    },
+    "decret": {
+      "label": "Décret n° 2001-351 (Secrétariat général du gouvernement)",
+      "url": "https://sgg.gouv.bj/doc/decret-2001-351/download",
+      "sha256": "43988db1764736e3f2ac420ce72124c66b39ed2255d52050e17cf80b8fca7444",
+      "hashed": "2026-11-29",
+      "archive": null
+    },
+    "faostat": {
+      "label": "FAOSTAT, QCL, café vert, Bénin (fichier du 31 décembre 2025)",
+      "url": "https://www.fao.org/faostat/fr/#data/QCL",
+      "sha256": null,
+      "hashed": null,
+      "archive": null,
+      "note": "Fichier interactif non figé : aucune empreinte sha256 ni archive enregistrée à ce jour. La valeur est reprise comme estimation de la FAO (drapeau E), à confirmer auprès de la statistique nationale."
+    },
+    "lanatayaise": {
+      "label": "Lanatayaise (2026), page indisponible depuis novembre 2026",
+      "url": "https://lanatayaise.com/production-du-cacao-et-du-cafe-un-programme-cooperatif-lance-pour-developper-la-filiere-au-centre-et-au-nord-du-benin/",
+      "sha256": null,
+      "hashed": null,
+      "archive": null
+    }
+  },
+  "claims": [
+    {
+      "id": "oic-1970",
+      "text": "Production moyenne du Bénin : 18 000 sacs de 60 kg dans les années 1970.",
+      "value": "18 000",
+      "unit": "sacs de 60 kg",
+      "scope": "Bénin, moyenne de la décennie 1970",
+      "level": "institutionnelle",
+      "doc": "oic",
+      "where": "annexe, tableau 1"
+    },
+    {
+      "id": "oic-1980",
+      "text": "Production moyenne du Bénin : 33 000 sacs de 60 kg dans les années 1980 (environ 1 980 t, calcul du site).",
+      "value": "33 000",
+      "unit": "sacs de 60 kg",
+      "scope": "Bénin, moyenne de la décennie 1980",
+      "level": "institutionnelle",
+      "doc": "oic",
+      "where": "annexe, tableau 1"
+    },
+    {
+      "id": "oic-zero",
+      "text": "Aucune production enregistrée dans les années 1990, 2000 et en 2013/14 (estimation). Un 0 peut être un arrondi ou une absence d'enregistrement.",
+      "value": "0",
+      "unit": "milliers de sacs",
+      "scope": "Bénin, années 1990, 2000, 2013/14",
+      "level": "institutionnelle",
+      "doc": "oic",
+      "where": "annexe, tableau 1"
+    },
+    {
+      "id": "oic-producteurs",
+      "text": "8 000 producteurs, tous en petites exploitations, et 15 000 ha de café. Estimations publiées en 2015, année d'observation non précisée.",
+      "value": "8 000 producteurs ; 15 000 ha",
+      "unit": "producteurs ; hectares",
+      "scope": "Bénin, estimation publiée en 2015",
+      "level": "institutionnelle",
+      "doc": "oic",
+      "where": "annexe, tableau 3"
+    },
+    {
+      "id": "decret-1960",
+      "text": "De 1960 à 1972, environ 10 000 t exportées sur 5 000 ha.",
+      "value": "10 000",
+      "unit": "t exportées",
+      "scope": "Bénin, 1960-1972",
+      "level": "officielle-historique",
+      "doc": "decret",
+      "where": "pages 2 et 3"
+    },
+    {
+      "id": "decret-1972",
+      "text": "De 1972 à 1993, des plantations passées de 5 000 à 600 ha pour environ 150 t par an.",
+      "value": "600",
+      "unit": "ha (environ 150 t/an)",
+      "scope": "Bénin, 1972-1993",
+      "level": "officielle-historique",
+      "doc": "decret",
+      "where": "pages 2 et 3"
+    },
+    {
+      "id": "decret-1997",
+      "text": "78,5 ha de nouvelles plantations de 1997 à 1999 ; regain d'intérêt de 2 000 producteurs depuis 1994.",
+      "value": "78,5",
+      "unit": "ha",
+      "scope": "Bénin, 1997-1999",
+      "level": "officielle-historique",
+      "doc": "decret",
+      "where": "pages 2 et 3"
+    },
+    {
+      "id": "decret-exports",
+      "text": "Exportations contrôlées : 32,6 t (1991), 49,5 t (1992), 234,3 t (1993), 100,2 t (1994), 120 t (1995), 1 850,8 t (1996), 1 144,0 t (1997). Les écarts de 1996 et 1997 sont attribués à la contrebande de production de pays voisins : ce ne sont pas des volumes produits au Bénin.",
+      "value": "1 850,8 (1996) ; 1 144,0 (1997)",
+      "unit": "t exportées",
+      "scope": "Bénin, 1991-1997, exportations contrôlées",
+      "level": "officielle-historique",
+      "doc": "decret",
+      "where": "pages 2 et 3"
+    },
+    {
+      "id": "decret-potentiel",
+      "text": "Plus de 700 000 ha de zones favorables (97 % dans les départements du Sud). Potentiel estimé en 2001, pas une surface cultivée.",
+      "value": "> 700 000",
+      "unit": "ha",
+      "scope": "Bénin, potentiel estimé en 2001",
+      "level": "officielle-historique",
+      "doc": "decret",
+      "where": "pages 2 et 3"
+    },
+    {
+      "id": "faostat-2024",
+      "text": "55,13 t de café vert en 2024 (55,00 en 2021, 55,30 en 2022, 55,09 en 2023), sur 284 ha récoltés, soit 194,5 kg/ha. Chaque valeur 2016-2024 porte le drapeau E : valeur estimée, non statistique nationale déclarée.",
+      "value": "55,13",
+      "unit": "t de café vert",
+      "scope": "Bénin, 2024",
+      "level": "estimée",
+      "doc": "faostat",
+      "where": "fichier QCL du 31 décembre 2025",
+      "confirmation": "Non confirmée par la Direction de la Statistique Agricole (rapports 2023-2024 et 2024-2025 relus : pas de série café)."
+    },
+    {
+      "id": "promoteurs-2026",
+      "text": "Selon les promoteurs (Association IBILE, Coopérative Cacao-Café Bénin), plus de 300 producteurs engagés et plus de 80 000 plants disponibles (annonce du 26 juin 2026).",
+      "value": "> 300 producteurs ; > 80 000 plants",
+      "unit": "producteurs ; plants",
+      "scope": "Centre et Nord du Bénin, déclaration du 26 juin 2026",
+      "level": "à confirmer",
+      "doc": "lanatayaise",
+      "where": "article cité (page indisponible)",
+      "confirmation": "Déclarations des promoteurs, sans confirmation indépendante."
+    }
+  ],
+  "disagreements": [
+    {
+      "id": "oic-vs-decret",
+      "title": "OIC et décret sur les années 1990",
+      "a": "L'OIC n'enregistre aucune production dans les années 1990 (moyenne décennale en milliers de sacs).",
+      "b": "Le décret de 2001 décrit une activité réelle : environ 150 t par an sur près de 600 ha et des exportations contrôlées.",
+      "reading": "Le site ne conclut pas à une contradiction : les deux sources ne mesurent pas la même chose, et un 0 de l'OIC peut être un arrondi ou une absence d'enregistrement. On retient que le décret atteste une activité caféière que l'OIC n'enregistre pas à son niveau d'arrondi.",
+      "claims": [
+        "oic-zero",
+        "decret-1972"
+      ]
+    },
+    {
+      "id": "faostat-vs-national",
+      "title": "FAOSTAT (55 t) sans confirmation nationale",
+      "a": "FAOSTAT donne environ 55 t de café vert par an sur 2021-2024, toutes marquées valeurs estimées.",
+      "b": "Les rapports de la Direction de la Statistique Agricole relus (campagnes 2023-2024 et 2024-2025) ne contiennent pas de série café.",
+      "reading": "Ce n'est pas une contradiction : l'absence de série nationale ne confirme pas et n'infirme pas l'estimation de la FAO. Elle ne permet pas de conclure à une production nulle. La confirmation reste à trouver.",
+      "claims": [
+        "faostat-2024"
+      ]
+    },
+    {
+      "id": "deux-reprises",
+      "title": "Deux articles, une seule annonce",
+      "a": "Lanatayaise et Lalibori rapportent le même programme coopératif le 26 juin 2026.",
+      "b": "Agri Impact couvre le même programme (20 août 2026).",
+      "reading": "Les chiffres viennent des promoteurs. Deux reprises d'une même annonce ne font pas deux confirmations indépendantes.",
+      "claims": [
+        "promoteurs-2026"
+      ]
+    }
+  ]
 }
