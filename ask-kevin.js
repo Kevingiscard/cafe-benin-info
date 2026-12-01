@@ -23,6 +23,7 @@
     btn.addEventListener('click', () => {
       btn.setAttribute('aria-expanded', 'true'); btn.hidden = true;
       const started = Date.now();
+      const MIN_FILL_MS = 1200;
       const form = mk('form', { class: 'ask-form', novalidate: '' });
       const q = mk('textarea', { id: 'ask-q', name: 'question', maxlength: String(MAX), rows: '3', required: '' }); q.value = question.slice(0, MAX);
       const e = mk('input', { id: 'ask-e', name: 'email', type: 'email', autocomplete: 'email', required: '' });
@@ -36,9 +37,12 @@
       form.append(row('Votre question (500 caractères max.)', 'ask-q', q), row('Votre e-mail (pour la réponse)', 'ask-e', e),
         mk('p', { class: 'muted small' }, 'N’écrivez pas de données de santé ou d’autres informations sensibles.'), cl, trap, go, status);
       wrap.append(form); log.scrollTop = log.scrollHeight; q.focus();
+      [q, e, c].forEach(el => { el.addEventListener('focus', () => { trap.value = ''; }); el.addEventListener('input', () => { trap.value = ''; }); });
       form.addEventListener('submit', async ev => {
         ev.preventDefault();
-        if (trap.value || Date.now() - started < 2000) { status.textContent = 'Envoi bloqué par la protection anti-spam. Attendez un instant puis réessayez.'; return; }
+        if (trap.value) { status.textContent = 'Envoi bloqué par la protection anti-spam.'; return; }
+        const remain = MIN_FILL_MS - (Date.now() - started);
+        if (remain > 0) { go.disabled = true; status.textContent = 'Envoi en cours…'; await new Promise(res => setTimeout(res, remain)); go.disabled = false; }
         if (sent() >= 3) { status.textContent = 'Limite atteinte pour cette session. Revenez plus tard.'; return; }
         const qv = q.value.trim(), ev2 = e.value.trim();
         if (qv.length < 5) { status.textContent = 'Écrivez votre question.'; return; }
