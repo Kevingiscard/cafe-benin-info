@@ -4,9 +4,9 @@ Une encyclopédie documentaire francophone consacrée au café, de la plante à 
 
 ## Lien public unique
 
-**Site officiel :** https://cafe-benin-info.edgeone.dev/
+**Site officiel (lien unique) :** https://cafe-benin.pages.dev/
 
-Le dépôt GitHub et sa branche `main` sont la source de vérité du code. Le site public est servi sur Tencent Cloud EdgeOne à l’adresse ci-dessus. Le workflow GitHub Actions décrit plus bas exécute les contrôles qualité ; il ne publie pas lui-même le site. Le mécanisme exact de synchronisation entre `main` et EdgeOne doit être vérifié dans la configuration Tencent EdgeOne avant de le présenter comme automatique. L’ancienne adresse Vercel n’est qu’un alias éventuel et doit être testée séparément.
+Le dépôt GitHub et sa branche `main` sont la source de vérité du code. Le site public est servi sur Cloudflare Pages à l’adresse ci-dessus ; c’est la seule adresse officielle. L’ancienne adresse Vercel redirige vers elle de façon permanente (vercel.json). Une copie historique existe sur Tencent Cloud EdgeOne (cafe-benin-info.edgeone.dev) ; elle n’est pas un lien officiel. Le workflow GitHub Actions décrit plus bas exécute les contrôles qualité ; la publication se fait par déploiement Cloudflare Pages.
 
 ## Ce que le site permet de faire
 
