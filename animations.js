@@ -4,7 +4,7 @@
   const mq = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
   if (!mq || mq.matches) return;
   const link = document.createElement('link');
-  link.rel = 'stylesheet'; link.href = 'animations.css?v=1';
+  link.rel = 'stylesheet'; link.href = 'animations.css?v=2';
   document.head.appendChild(link);
   document.documentElement.classList.add('cb-anim');
   const small = window.matchMedia('(max-width: 700px)').matches;
@@ -16,8 +16,7 @@
   const io = 'IntersectionObserver' in window ? new IntersectionObserver(entries => entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('cb-in'); io.unobserve(en.target); } }), { threshold: 0.12, rootMargin: '0px 0px -6% 0px' }) : null;
   targets.forEach((el, i) => {
     el.classList.add('cb-reveal');
-    if (i % 5 === 0 && el.tagName !== 'H2') el.classList.add('cb-left');
-    el.style.setProperty('--cb-d', ((i % 4) * 90) + 'ms');
+        el.style.setProperty('--cb-d', ((i % 4) * 100) + 'ms');
     if (io) io.observe(el); else el.classList.add('cb-in');
   });
   // Filet de sécurité : tout est visible après 3 s même si l'observateur échoue.

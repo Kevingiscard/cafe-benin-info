@@ -1,21 +1,19 @@
 /* Animations Café Bénin : décoratives, sans bibliothèque, désactivées si l'utilisateur réduit les animations. */
 @media (prefers-reduced-motion: no-preference) {
-  html.cb-anim { --cb-ease: cubic-bezier(.22,.8,.24,1); }
+  html.cb-anim { --cb-ease: cubic-bezier(.22,.8,.24,1); --cb-out: ease-out; --cb-radius: 14px; --cb-shadow: 0 10px 26px rgba(60,35,15,.16); --cb-shadow-lg: 0 14px 30px rgba(60,35,15,.18); }
 
   /* Apparitions au défilement */
-  html.cb-anim .cb-reveal { opacity: 0; transform: translate3d(0, 28px, 0); transition: opacity .8s var(--cb-ease), transform .8s var(--cb-ease); transition-delay: var(--cb-d, 0ms); }
-  html.cb-anim .cb-reveal.cb-in { opacity: 1; transform: none; }
-  html.cb-anim .cb-reveal.cb-left { transform: translate3d(-34px, 0, 0); }
-  html.cb-anim .cb-reveal.cb-left.cb-in { transform: none; }
+  html.cb-anim .cb-reveal { opacity: 0; filter: blur(4px); transform: translate3d(0, 12px, 0); transition: opacity .4s var(--cb-out), filter .4s var(--cb-out), transform .4s var(--cb-out); transition-delay: var(--cb-d, 0ms); }
+  html.cb-anim .cb-reveal.cb-in { opacity: 1; filter: none; transform: none; }
 
   /* Entrée du hero, ligne par ligne */
-  html.cb-anim .hero-text > * { animation: cb-rise .9s var(--cb-ease) both; }
-  html.cb-anim .hero-text > :nth-child(2) { animation-delay: .12s; }
-  html.cb-anim .hero-text > :nth-child(3) { animation-delay: .24s; }
-  html.cb-anim .hero-text > :nth-child(4) { animation-delay: .36s; }
-  html.cb-anim .hero-text > :nth-child(5) { animation-delay: .48s; }
-  html.cb-anim .hero-text > :nth-child(6) { animation-delay: .6s; }
-  @keyframes cb-rise { from { opacity: 0; transform: translate3d(0, 22px, 0); } to { opacity: 1; transform: none; } }
+  html.cb-anim .hero-text > * { animation: cb-rise .4s var(--cb-out) both; }
+  html.cb-anim .hero-text > :nth-child(2) { animation-delay: .1s; }
+  html.cb-anim .hero-text > :nth-child(3) { animation-delay: .2s; }
+  html.cb-anim .hero-text > :nth-child(4) { animation-delay: .3s; }
+  html.cb-anim .hero-text > :nth-child(5) { animation-delay: .4s; }
+  html.cb-anim .hero-text > :nth-child(6) { animation-delay: .5s; }
+  @keyframes cb-rise { from { opacity: 0; filter: blur(4px); transform: translate3d(0, 12px, 0); } to { opacity: 1; filter: none; transform: none; } }
 
   /* Vapeur de café */
   .cb-fx { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; }
@@ -34,16 +32,23 @@
 
   /* Micro-interactions */
   .btn, button.btn { transition: transform .25s var(--cb-ease), box-shadow .25s ease, background-color .25s ease; }
-  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(60,35,15,.22); }
+  .btn:hover { transform: translateY(-2px); box-shadow: var(--cb-shadow); }
   .btn:active { transform: translateY(0) scale(.97); }
-  html.cb-anim [class*="card"]:not(.cb-extra) { transition: transform .35s var(--cb-ease), box-shadow .35s ease; }
-  html.cb-anim [class*="card"]:not(.cb-extra):hover { transform: translateY(-5px); box-shadow: 0 14px 30px rgba(60,35,15,.18); }
+  html.cb-anim [class*="card"]:not(.cb-extra) { transition: opacity .4s var(--cb-out), filter .4s var(--cb-out), transform .35s var(--cb-ease), box-shadow .35s ease; transition-delay: var(--cb-d, 0ms), var(--cb-d, 0ms), 0ms, 0ms; }
+  html.cb-anim [class*="card"]:not(.cb-extra):hover { transform: translateY(-5px); box-shadow: var(--cb-shadow-lg); }
   html.cb-anim main a:not(.btn) { background-image: linear-gradient(currentColor, currentColor); background-size: 0 1px; background-position: 0 100%; background-repeat: no-repeat; transition: background-size .35s var(--cb-ease); }
   html.cb-anim main a:not(.btn):hover { background-size: 100% 1px; }
-  details[open] > :not(summary) { animation: cb-open .5s var(--cb-ease); }
-  @keyframes cb-open { from { opacity: 0; transform: translate3d(0, -8px, 0); } to { opacity: 1; transform: none; } }
+  details[open] > :not(summary) { animation: cb-open .4s var(--cb-out); }
+  @keyframes cb-open { from { opacity: 0; filter: blur(4px); transform: translate3d(0, 12px, 0); } to { opacity: 1; filter: none; transform: none; } }
   html.cb-anim .cb-pulse { animation: cb-pulse 2.6s ease-in-out infinite; }
   @keyframes cb-pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(185,136,74,.35); } 50% { box-shadow: 0 0 0 10px rgba(185,136,74,0); } }
+
+  /* Fiche du dictionnaire : entrée douce, sortie discrète de 150 ms (amélioration progressive) */
+  .dict-detail { opacity: 0; transition: opacity .15s ease-out, display .15s allow-discrete; }
+  .dict-detail.open { opacity: 1; transition-duration: .4s; }
+  .dict-detail-panel { opacity: 0; filter: blur(4px); transform: translate3d(0, -12px, 0); transition: opacity .15s ease-out, filter .15s ease-out, transform .15s ease-out; }
+  .dict-detail.open .dict-detail-panel { opacity: 1; filter: none; transform: none; transition-duration: .4s; }
+  @starting-style { .dict-detail.open { opacity: 0; } .dict-detail.open .dict-detail-panel { opacity: 0; filter: blur(4px); transform: translate3d(0, 12px, 0); } }
 
   /* Douceur au chargement */
   html.cb-anim body { animation: cb-fade .6s ease both; }
