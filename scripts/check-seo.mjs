@@ -34,7 +34,9 @@ for (const page of pages) {
       if (parsed.url !== pageOrigin) fail(`${page}: JSON-LD incohérent avec l’URL publique.`);
     } catch { fail(`${page}: JSON-LD invalide.`); }
   }
-  if (!sitemap.includes(`<loc>${pageOrigin}</loc>`)) fail(`${page}: page absente du sitemap.`);
+  const isNoindex = /<meta name="robots" content="[^"]*noindex/.test(html);
+  if (!isNoindex && !sitemap.includes(`<loc>${pageOrigin}</loc>`)) fail(`${page}: page absente du sitemap.`);
+  if (isNoindex && sitemap.includes(`<loc>${pageOrigin}</loc>`)) fail(`${page}: page noindex présente dans le sitemap.`);
 }
 if (!robots.includes(`${origin}sitemap.xml`)) fail('robots.txt ne déclare pas le sitemap public.');
 if (!sitemap.includes(`<loc>${origin}</loc>`)) fail('sitemap.xml ne déclare pas la page d’accueil publique.');
