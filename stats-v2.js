@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  // Mesure d'audience GoatCounter (sans cookie), chargée seulement après un « Autoriser la mesure » explicite.
+  // Mesure d'audience GoatCounter et Umami (sans cookie), chargée seulement après un « Autoriser la mesure » explicite.
   // Sans choix, après un refus ou avec Do Not Track / Global Privacy Control : aucune requête.
   const KEY = 'cb-cookie-choice-v1';
   const allowed = () => {
@@ -17,6 +17,13 @@
     s.src = 'https://gc.zgo.at/count.js';
     s.setAttribute('data-goatcounter', 'https://cafe-benin.goatcounter.com/count');
     document.head.appendChild(s);
+    const u = document.createElement('script');
+    u.defer = true;
+    u.src = 'https://cloud.umami.is/script.js';
+    u.setAttribute('data-website-id', 'd1efff85-7bcd-4493-875b-ecb80fc78023');
+    u.setAttribute('data-domains', 'cafe-benin.pages.dev');
+    u.setAttribute('data-do-not-track', 'true');
+    document.head.appendChild(u);
   };
   window.cbLoadStats = load;
   load();
