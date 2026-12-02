@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-02 — Audit fusionné : corrections vérifiées
+- projet-cotonou : désindexé (noindex), retiré du sitemap, balises og/twitter alignées ; contrôles ajoutés aux scripts de vérification.
+- Confidentialité : état actuel daté du 2 décembre 2026 ; les questions CaféBot conservées par Web3Forms sont supprimées manuellement.
+- Santé et filière : renvois OMS/EFSA et note de réconciliation USDA/OIC. Pages anglaises : og:locale corrigé. Aucune entrée supprimée.
+
 ## 2026-12-02 — Audit Mistral : vérifications et ajouts
 - Sitemap contrôlé : les 51 URL sont valides, aucune n'est cassée par un retour à la ligne (mentions-legales et chapitre-extraction-en répondent en 200). Rien à corriger.
 - Page anglaise : la phrase « les chapitres liés restent en français » était obsolète — neuf chapitres ont une version anglaise ; la page les liste et les relie désormais.
