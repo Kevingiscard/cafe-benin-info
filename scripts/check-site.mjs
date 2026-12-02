@@ -45,7 +45,10 @@ for (const file of pages.sort()) {
 const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
 for (const page of pages) {
   const expected = `${origin}${page === 'index.html' ? '' : page.replace(/\.html$/, '')}`;
-  if (!sitemap.includes(`<loc>${expected}</loc>`)) fail(`sitemap.xml: page absente : ${expected}`);
+  const html = fs.readFileSync(path.join(root, page), 'utf8');
+  const isNoindex = /<meta name="robots" content="[^"]*noindex/.test(html);
+  if (!isNoindex && !sitemap.includes(`<loc>${expected}</loc>`)) fail(`sitemap.xml: page absente : ${expected}`);
+  if (isNoindex && sitemap.includes(`<loc>${expected}</loc>`)) fail(`sitemap.xml: page noindex présente : ${expected}`);
 }
 if (!fs.existsSync(path.join(root, 'a-propos.html'))) fail('Page auteur absente.');
 if (warnings.length) warnings.forEach(message => console.warn(`! ${message}`));
