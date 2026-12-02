@@ -1,119 +1,44 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://cloud.umami.is; connect-src 'self' https://cafe-benin.goatcounter.com https://cloud.umami.is https://gateway.umami.is; base-uri 'self'; form-action 'self' mailto:">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<script>!function(){try{var e=localStorage.getItem('cb-theme'),t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=e||t}catch(e){document.documentElement.dataset.theme='light'}}()</script>
-<title>Post-harvest processing | Café Bénin</title>
-<meta name="description" content="From cherry to green coffee: natural, semi-washed, washed and honey processes, with sources.">
-<meta name="theme-color" content="#f5f0e7">
-<meta name="robots" content="index,follow">
-<meta property="og:title" content="Post-harvest processing · Café Bénin">
-<meta property="og:description" content="From cherry to green coffee: natural, semi-washed, washed and honey processes, with sources.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://cafe-benin.pages.dev/chapitre-post-recolte-en">
-<meta property="og:image" content="https://cafe-benin.pages.dev/img/ch-postrecolte.webp">
-<meta property="og:locale" content="en_US">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Post-harvest processing · Café Bénin">
-<meta name="twitter:description" content="From cherry to green coffee: natural, semi-washed, washed and honey processes, with sources.">
-<meta name="twitter:image" content="https://cafe-benin.pages.dev/img/ch-postrecolte.webp">
-<link rel="canonical" href="https://cafe-benin.pages.dev/chapitre-post-recolte-en"><link rel="alternate" hreflang="en" href="https://cafe-benin.pages.dev/chapitre-post-recolte-en"><link rel="alternate" hreflang="fr" href="https://cafe-benin.pages.dev/chapitre-post-recolte"><link rel="alternate" hreflang="x-default" href="https://cafe-benin.pages.dev/chapitre-post-recolte">
-<link rel="manifest" href="site.webmanifest">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="b-f88896051f.css">
+# Changelog
+
+## 2026-12-02 — Mesure d'audience Umami (facultative)
+- Umami (sans cookie, données dans l'Union européenne) s'ajoute à GoatCounter. Même règle : rien n'est chargé sans « Autoriser la mesure », ni avec « Ne pas me suivre ». Politique de confidentialité, bandeau et en-têtes de sécurité mis à jour.
+
+## 2026-12-02 — Audit fusionné : corrections vérifiées
+- projet-cotonou : désindexé (noindex), retiré du sitemap, balises og/twitter alignées ; contrôles ajoutés aux scripts de vérification.
+- Confidentialité : état actuel daté du 2 décembre 2026 ; les questions CaféBot conservées par Web3Forms sont supprimées manuellement.
+- Santé et filière : renvois OMS/EFSA et note de réconciliation USDA/OIC. Pages anglaises : og:locale corrigé. Aucune entrée supprimée.
+
+## 2026-12-02 — Audit Mistral : vérifications et ajouts
+- Sitemap contrôlé : les 51 URL sont valides, aucune n'est cassée par un retour à la ligne (mentions-legales et chapitre-extraction-en répondent en 200). Rien à corriger.
+- Page anglaise : la phrase « les chapitres liés restent en français » était obsolète — neuf chapitres ont une version anglaise ; la page les liste et les relie désormais.
+- Observatoire : la série béninoise FAOSTAT (2021-2024, drapeau E) est téléchargeable en CSV ; l'étape suivante est documentée (demande de la série café nationale à la DSA et à l'INStaD).
+
+## 2026-12-01 — Lien unique, corrections d'audit et fiabilité
+- Adresse officielle unique : https://cafe-benin.pages.dev/ (Cloudflare Pages). README et DEPLOYMENT_STATUS alignés ; l'ancienne adresse Vercel redirige en permanence ; la copie Tencent EdgeOne est décrite comme historique, plus présentée comme officielle.
+- 23 liens GitHub corrigés (github.com/cafebenin/cafe-benin-info) ; LinkedIn retiré de la Biographie, remplacé par TikTok @cafedubenin, ajouté aussi en pied de page et dans la section Contribuer.
+- CaféBot : l'anti-spam ne bloque plus un envoi rapide légitime (attente automatique de 1,2 s au lieu d'un message d'erreur) et le champ piège est vidé dès qu'un champ visible est touché (autoremplissage mobile). Envoi réel testé bout en bout.
+- Dictionnaire : 125 fiches sans source affichent « Source à retrouver », les 95 fiches partielles affichent leur niveau réel ; aucune entrée supprimée (310 au total).
+- Dictionnaire : lots de fiches sourcées (Dégustation WCR/SCA, Qualité SCA/ISO 4072, Torréfaction, Méthodologie CDC/Cochrane/OCEBM/NAS) portant le total à 185 fiches avec sources.
+- Recettes : annonce corrigée de « 8 fiches » à « 5 fiches », conformément au contenu réel.
+- Workflow Tencent COS passé en manuel (déploiement abandonné, secrets absents) ; plus d'échec à chaque push.
+- claims.json : la source FAOSTAT (55,13 t, drapeau E) documente désormais l'absence d'empreinte sha256 et d'archive (fichier interactif non figé).
+- Correctif menu mobile : panneau fonctionnel de 980 à 1279 px (iPad paysage).
+
+## 2026-11-30 — Pages de transparence et CaféBot
+- Nouvelles pages : Soutenir, Offres, Registre des données, Politique de contributions, Réutilisation des données, Propriété intellectuelle, Conservation et sécurité.
+- Registre de traitements, checklist sécurité et rapport de conformité dans docs/ ; registre de données en JSON.
+- CaféBot : envoi volontaire d'une question à l'équipe via Web3Forms (consentement explicite, sections Confidentialité et RGPD).
+- Animations : cascade douce, sorties 150 ms, mouvement réduit respecté ; bannière Hico ; prénom de l'éditeur remplacé par « l'équipe Café Bénin » sur les pages du site.
+- Recettes enrichies ; pages debuter, questions, nouveautes, biographie, preuves, benin-en et tools-en retravaillées.
 
 
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Post-harvest processing", "inLanguage": "en", "url": "https://cafe-benin.pages.dev/chapitre-post-recolte-en", "image": "https://cafe-benin.pages.dev/img/ch-postrecolte.webp", "isPartOf": {"@type": "WebSite", "name": "Café Bénin", "url": "https://cafe-benin.pages.dev/"}, "dateModified": "2026-11-22", "description": "From cherry to green coffee: natural, semi-washed, washed and honey processes, with sources."}</script>
-<link rel="stylesheet" href="print.css" media="print"><link rel="alternate" type="application/rss+xml" title="Nouveautés Café Bénin" href="feed.xml"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://cafe-benin.pages.dev/"}, {"@type": "ListItem", "position": 2, "name": "Post-récolte", "item": "https://cafe-benin.pages.dev/chapitre-post-recolte-en"}]}</script></head>
-<body>
-<a class="skip-link" href="#accueil">Aller au contenu principal</a>
-<div id="progress" aria-hidden="true"></div>
-<header id="site-nav" class="nav">
-  <div class="container nav-inner">
-    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">C</span><span>Café Bénin</span></a>
-    <nav class="nav-links" aria-label="Navigation principale">
-      <a href="explorer.html">Explorer</a>
-      <a href="benin.html">Dossier Bénin</a>
-      <a href="observatoire.html">Observatoire</a>
-      <a href="professionnels.html">Professionnels</a>
-      <a href="outils.html">Outils</a>
-      <a href="dictionnaire.html">Dictionnaire</a>
-      <a href="sources.html">Sources</a>
-    </nav>
-    <div class="nav-actions">
-      <button id="search-open" class="search-trigger" type="button">⌕ Rechercher <span>Ctrl K</span></button>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Activer le mode sombre" aria-pressed="false"><span aria-hidden="true">◐</span><span class="theme-toggle-label">Thème</span></button>
-      <button id="nav-toggle" class="menu-toggle icon-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav">☰</button>
-    </div>
-  </div>
-</header>
-<nav id="mobile-nav" class="mobile-nav" aria-label="Navigation mobile" aria-hidden="true">
-  <a class="mobile-link" href="explorer.html">Explorer les chapitres</a>
-  <a class="mobile-link" href="benin.html">Dossier Bénin</a>
-  <a class="mobile-link" href="observatoire.html">Observatoire des données</a>
-  <a class="mobile-link" href="professionnels.html">Espace professionnel</a>
-  <a class="mobile-link" href="outils.html">Outils pratiques</a>
-  <a class="mobile-link" href="dictionnaire.html">Dictionnaire</a>
-  <a class="mobile-link" href="sources.html">Sources et contribuer</a>
-  <a class="mobile-link" href="index.html#cafebot">CaféBot local</a>
-  <a class="mobile-link" href="a-propos.html">À propos</a>
-</nav>
-<div id="search-modal" class="search-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Recherche globale">
-  <div class="search-panel">
-    <div class="search-head">
-      <span id="search-title" aria-hidden="true">⌕</span>
-      <input id="global-search" type="search" placeholder="Rechercher un terme, une méthode, un chapitre…" aria-label="Recherche dans Café Bénin" aria-controls="search-results" name="global-search">
-      <button id="search-close" class="icon-btn" type="button" aria-label="Fermer la recherche">×</button>
-    </div>
-    <div id="search-results" class="search-results" aria-live="polite"></div>
-  </div>
-</div>
+## 2026-11-09 - Encyclopédie de référence
+- Page À propos premium avec signature claire de Kevin Giscard (consultant IA & expert digital)
+- Explorer enrichi : 10 chapitres détaillés avec descriptions approfondies et liens directs
+- Structure encyclopédique renforcée, français soutenu, tout cliquable
+- Images premium générées (portrait, anatomie de la cerise, chaîne de valeur)
+- Site positionné comme source d’information complète et méthodique sur le café
 
-<main id="accueil" class="chapter">
-<section class="chapter-hero" id="post-recolte-intro">
-  <img class="chapter-hero-img" src="img/ch-postrecolte.webp" srcset="img/ch-postrecolte-700.webp 700w, img/ch-postrecolte.webp 1280w" sizes="(max-width:600px) 400px, 100vw" alt="Illustration générée : cerises de café en séchage sur lits surélevés" fetchpriority="high">
-  <div class="container chapter-hero-text">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> › <a href="explorer.html">Explore</a> › <span>Post-harvest</span></nav>
-    <span class="eyebrow">Chapter 04 · Post-harvest</span>
-    <h1>Post-harvest processing</h1>
-    <p class="lead">Between the picked cherry and the green coffee, processing shapes the final quality. The sources cited here mainly describe the natural, semi-washed and washed methods.</p>
-  </div>
-</section>
-<div class="container chapter-body">
-  <section class="essential" id="post-recolte-essentiel" aria-labelledby="post-recolte-ess-t"><h2 id="post-recolte-ess-t">The essentials in three points</h2><ul><li>The FAO manual (Laos) aims for green coffee at 12 % moisture for export or roasting. This is that manual's target, not a universal standard <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>.</li>
-<li>Three basic methods: natural, semi-washed, washed. They differ in mucilage removal, water use and fermentation risk <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>.</li>
-<li>According to this manual, quality lost through over-fermentation, mould, odour or bean damage cannot be recovered <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>.</li></ul></section>
-  <section id="post-recolte-details" aria-labelledby="post-recolte-det-t"><h2 id="post-recolte-det-t">Go deeper</h2><p class="muted small">Tap a heading to open or close the section.</p>
-<details class="acc" open><summary>From fruit to green coffee</summary><div class="acc-body"><p>According to the FAO manual for Laos, processing takes the fresh cherry to a clean green bean at 12 % moisture. The cited chain includes harvest, pulping, <a class="term-link" href="dictionnaire.html?q=Fermentation">fermentation</a>, washing, drying, hulling, cleaning, grading, storage and transport; it varies with the method: the natural route skips pulping, the semi-washed route skips fermentation <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>.</p><figure class="arch-fig"><img src="img/postrecolte-methodes.svg" width="1200" height="470" loading="lazy" decoding="async" alt="Diagram comparing the natural, semi-washed and washed routes, from fruit to green coffee (labels in French)"><figcaption>The three processing routes described by the FAO manual <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>. Diagram made for the site.</figcaption></figure></div></details>
-<details class="acc"><summary>Washed route</summary><div class="acc-body"><p>In the FAO manual's description: pulping with water, then the <a class="term-link" href="dictionnaire.html?q=Mucilage">mucilage</a> (sugary layer) ferments for one to two days, then the <a class="term-link" href="dictionnaire.html?q=Parchemin">parchment</a> is washed thoroughly and dried to 12 %. The manual indicates 2 to 10 L of water per kg of fresh cherries and careful management of fermentation <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>.</p><figure class="arch-fig"><img src="img/postrecolte-voie-lavee.svg" width="1200" height="430" loading="lazy" decoding="async" alt="Diagram: four steps of the washed route: pulping, fermentation, washing, drying (labels in French)"><figcaption>The steps of the washed route according to the FAO manual <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>. <span class="arch-credit">Diagram made for the site.</span></figcaption></figure></div></details>
-<details class="acc"><summary>Semi-washed route</summary><div class="acc-body"><p>After pulping, the mucilage is removed mechanically by a demucilager, without fermentation. The manual indicates about 0.5 L of water per kg of fresh cherries, measured in studies in Laos and Myanmar <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>.</p><figure class="arch-fig"><img src="img/postrecolte-semi-lavee.svg" width="1200" height="400" loading="lazy" decoding="async" alt="Diagram: pulping then demucilager without fermentation, about 0.5 litre of water per kg (labels in French)"><figcaption>The semi-washed route without fermentation and its measured water use <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>. <span class="arch-credit">Diagram made for the site.</span></figcaption></figure></div></details>
-<details class="acc"><summary>Natural route</summary><div class="acc-body"><p>A one-step operation: the bean dries inside the whole fruit down to 12 %, then the dried cherry is hulled. The manual judges it cheap but of low quality and not recommended, in the Laos context where it is mostly used for robusta. This is the manual's judgement; other sources describe high-quality natural coffees (to be documented) <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>.</p><figure class="arch-fig"><img src="img/coffee-drying-uganda-ccbysa.webp" srcset="img/coffee-drying-uganda-ccbysa-800.webp 800w, img/coffee-drying-uganda-ccbysa.webp 1200w" sizes="(max-width:1000px) 100vw, 960px" width="1200" height="900" loading="lazy" decoding="async" alt="Photograph: red coffee cherries spread on drying beds, two women sorting by hand"><figcaption>Cherries drying on beds (Uganda): the natural route dries the whole fruit <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>. <span class="arch-credit">Photograph: Philip Asedri Dradrio, <a href="https://commons.wikimedia.org/wiki/File:Women_drying_coffee.jpg" rel="noopener">CC BY-SA 4.0, via Wikimedia Commons</a>.</span></figcaption></figure></div></details>
-<details class="acc"><summary>Batches and contamination</summary><div class="acc-body"><p>According to the FAO manual, any fermented leftover from the previous day contaminates freshly harvested cherries and degrades the whole batch <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>. Strict selection of ripe red cherries makes pulping and grading easier <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>.</p><figure class="arch-fig"><img src="img/postrecolte-contamination.svg" width="1200" height="400" loading="lazy" decoding="async" alt="Diagram: fermented leftovers from the previous day, contamination, degraded batch (labels in French)"><figcaption>The contamination chain described by the FAO manual <sup class="cite"><a href="#ref-faopost" aria-label="Source 1">[1]</a></sup>. <span class="arch-credit">Diagram made for the site.</span></figcaption></figure></div></details>
-<details class="acc"><summary>Honey process</summary><div class="acc-body"><p>A "honey" is a coffee that is pulped and then dried with its sticky mucilage; precise definitions vary from one producer to another <sup class="cite"><a href="#ref-dcn" aria-label="Source 2">[2]</a></sup>. In Costa Rica, three degrees are generally distinguished, from yellow to red and then black <sup class="cite"><a href="#ref-barista" aria-label="Source 3">[3]</a></sup>. These labels are not standardised: ask for the actual process.</p><figure class="arch-fig"><img src="img/coffee-drying-process-web.webp" srcset="img/coffee-drying-process-web-800.webp 800w, img/coffee-drying-process-web.webp 1600w" sizes="(max-width:1000px) 100vw, 960px" width="1600" height="1067" loading="lazy" decoding="async" alt="Illustration: drying beds of coffee cherries in full sun"><figcaption>Drying on raised beds, also used for honey coffees <sup class="cite"><a href="#ref-dcn" aria-label="Source 2">[2]</a></sup>. <span class="arch-credit">Illustration generated for the site, no real place depicted.</span></figcaption></figure></div></details>
-  </section>
-  <p class="img-note">Header image: illustration generated for the site, with editorial value, not a photographic document. The other visuals on the page carry their own credit in the caption.</p>
-  <section id="post-recolte-termes" aria-labelledby="post-recolte-ter-t"><h2 id="post-recolte-ter-t">Dictionary terms (in French)</h2><div class="chips"><a class="chip" href="dictionnaire.html?q=Mucilage">Mucilage</a><a class="chip" href="dictionnaire.html?q=Parchemin">Parchemin</a><a class="chip" href="dictionnaire.html?q=Fermentation">Fermentation</a><a class="chip" href="dictionnaire.html?q=Caf%C3%A9%20vert">Café vert</a></div></section>
-  <section id="post-recolte-sources" class="refs" aria-labelledby="post-recolte-src-t"><h2 id="post-recolte-src-t">References</h2><details class="refs-fold"><summary>Show the 3 references</summary><p class="muted small">Claims point to the numbered references below, with their access date. Sections marked "to be documented" have no verified source yet and assert nothing. Some sources are secondary: their nature is stated in their title.</p><ol>
-<li id="ref-faopost"><a href="https://www.fao.org/4/ae939e/ae939e08.htm" rel="noopener noreferrer" target="_blank">FAO, Arabica coffee manual for Lao PDR: processing (ae939e)</a> <span class="muted">· accessed 20 November 2026</span></li>
-<li id="ref-dcn"><a href="https://dailycoffeenews.com/2017/12/04/honey-process-get-to-know-this-sweetheart-of-specialty-coffee/" rel="noopener noreferrer" target="_blank">Daily Coffee News (2017), « Honey process: get to know this sweetheart of specialty coffee »</a> <span class="muted">· accessed 20 November 2026</span></li>
-<li id="ref-barista"><a href="https://www.baristamagazine.com/hello-honey-look-costa-rican-process-thats-making-coffee-colorful/" rel="noopener noreferrer" target="_blank">Barista Magazine, "Hello, Honey": the Costa Rican honey process</a> <span class="muted">· accessed 20 November 2026</span></li>
-  </ol></details></section>
-  <nav class="pager" aria-label="Neighbouring chapters"><a href="chapitre-agronomie-en.html"><small>← Previous</small><b>Cultivation and agronomy</b></a><a href="chapitre-torrefaction-en.html"><small>Next →</small><b>Roasting</b></a></nav>
-</div>
-<div class="container cb-revision"><p>Editorial revision: <time datetime="2026-11-22">2026-11-22</time>. Dates and data limits remain those given in their sources. Translated from the French chapter.</p></div></main>
-<footer class="footer">
-  <div class="container footer-grid">
-    <div><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">C</span><span>Café Bénin</span></a><p class="muted">Atlas documentaire francophone du café, de la plante à la tasse.</p></div>
-    <div><p><a href="explorer.html">Explorer</a> · <a href="benin.html">Dossier Bénin</a> · <a href="outils.html">Outils</a> · <a href="dictionnaire.html">Dictionnaire</a></p><p><a href="observatoire.html">Observatoire</a> · <a href="professionnels.html">Professionnels</a> · <a href="sources.html">Sources</a></p><p><a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="cgu.html">CGU</a></p></div>
-    <p class="muted">© <span id="year"></span> Café Bénin · Projet documentaire porté par l’équipe Café Bénin.</p>
-  </div>
-<div class="container support-row"><p><a class="support-link" href="https://ko-fi.com/cafebenin" target="_blank" rel="noopener noreferrer">Soutenir Café Bénin</a></p></div><nav class="container cb-more" aria-label="Autres parcours"><a href="debuter.html">Débuter</a><a href="questions.html">Questions fréquentes</a><a href="varietes.html">Variétés et clones</a><a href="nouveautes.html">Nouveautés</a><a href="feed.xml">Flux RSS</a><a href="benin-en.html">English</a></nav></footer>
-<div id="toast" class="toast" role="status" aria-live="polite"></div>
-<script src="dictionary-v4.js" defer></script>
-<script src="local-assistant.js" defer></script>
-<script src="app.js" defer></script>
-<div id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="cookie-title" hidden><div><h2 id="cookie-title">Respecter votre choix</h2><p>Le site utilise le stockage local nécessaire aux préférences. Une mesure d’audience sans cookie (GoatCounter et Umami) compte les pages vues ; voir la page Confidentialité. <a href="rgpd.html">Lire la page RGPD</a>.</p><p id="cookie-status" class="sr-only" aria-live="polite"></p><div id="cookie-settings-panel" class="cookie-settings" hidden><label><input type="checkbox" checked disabled name="essential-preferences" id="essential-preferences"> <span>Préférences essentielles — actives pour mémoriser votre choix.</span></label><label><input id="analytics-choice" type="checkbox" name="analytics-choice"> <span>Mesure d’audience (GoatCounter et Umami) : facultative, sans cookie, activée seulement si vous l’acceptez.</span></label></div></div><div class="cookie-actions"><button id="cookies-essential" class="btn primary" type="button">Continuer sans analytics</button><button id="cookies-settings" class="btn" type="button">Choisir</button><button id="cookies-analytics" class="btn" type="button">Autoriser la mesure</button></div></div><button id="cookie-reset" class="cookie-preferences" type="button">Préférences cookies</button><script src="cookie-consent.js?v=2" defer></script>
-<script src="stats-v2.js" defer></script>
-<script src="print-support.js" defer></script></body>
-  </html>
+## Optimisations précédentes
+- Fluidité, interactivité et compatibilité multi-plateformes
+- Lien gratuit maintenu
