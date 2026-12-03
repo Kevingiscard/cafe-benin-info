@@ -1,0 +1,397 @@
+pays,indicateur,campagne,milliers_sacs_60kg,tonnes_approx,statut,source,source_url
+Brésil,production,2021/22,58100,3486000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,production,2022/23,62600,3756000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,production,2023/24,66300,3978000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,production,2024/25,65500,3930000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,production,2025/26,63000,3780000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,production,2026/27,71900,4314000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,production,2021/22,31580,1894800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,production,2022/23,28300,1698000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,production,2023/24,27550,1653000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,production,2024/25,29000,1740000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,production,2025/26,31700,1902000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,production,2026/27,32500,1950000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,production,2021/22,11800,708000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,production,2022/23,10700,642000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,production,2023/24,12760,765600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,production,2024/25,14800,888000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,production,2025/26,12500,750000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,production,2026/27,13400,804000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,production,2021/22,8150,489000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,production,2022/23,7300,438000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,production,2023/24,9130,547800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,production,2024/25,11460,687600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,production,2025/26,11560,693600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,production,2026/27,12100,726000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,production,2021/22,10580,634800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,production,2022/23,10700,642000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,production,2023/24,8150,489000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,production,2024/25,10700,642000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,production,2025/26,12370,742200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,production,2026/27,11380,682800,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,production,2021/22,6050,363000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,production,2022/23,6565,393900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,production,2023/24,6400,384000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,production,2024/25,6700,402000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,production,2025/26,7095,425700,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,production,2026/27,7160,429600,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,production,2021/22,5700,342000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,production,2022/23,5867,352020,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,production,2023/24,6560,393600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,production,2024/25,6059,363540,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,production,2025/26,6430,385800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,production,2026/27,6140,368400,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,production,2021/22,4800,288000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,production,2022/23,5700,342000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,production,2023/24,5050,303000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,production,2024/25,5200,312000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,production,2025/26,5530,331800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,production,2026/27,6030,361800,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,production,2021/22,4200,252000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,production,2022/23,3475,208500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,production,2023/24,3912,234720,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,production,2024/25,4120,247200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,production,2025/26,4764,285840,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,production,2026/27,4780,286800,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,production,2021/22,3740,224400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,production,2022/23,3545,212700,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,production,2023/24,3856,231360,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,production,2024/25,3928,235680,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,production,2025/26,4080,244800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,production,2026/27,4135,248100,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Guatemala,production,2021/22,3540,212400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Guatemala,production,2022/23,3270,196200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Guatemala,production,2023/24,3469,208140,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Guatemala,production,2024/25,3270,196200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Guatemala,production,2025/26,3155,189300,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Guatemala,production,2026/27,3260,195600,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Nicaragua,production,2021/22,2838,170280,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Nicaragua,production,2022/23,2590,155400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Nicaragua,production,2023/24,2347,140820,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Nicaragua,production,2024/25,2660,159600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Nicaragua,production,2025/26,2560,153600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Nicaragua,production,2026/27,2440,146400,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,production,2021/22,1800,108000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,production,2022/23,1800,108000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,production,2023/24,1800,108000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,production,2024/25,1900,114000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,production,2025/26,1900,114000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,production,2026/27,1900,114000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Tanzanie,production,2021/22,1200,72000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Tanzanie,production,2022/23,1200,72000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Tanzanie,production,2023/24,1350,81000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Tanzanie,production,2024/25,1350,81000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Tanzanie,production,2025/26,1450,87000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Tanzanie,production,2026/27,1600,96000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Malaisie,production,2021/22,2000,120000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Malaisie,production,2022/23,2000,120000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Malaisie,production,2023/24,1330,79800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Malaisie,production,2024/25,1400,84000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Malaisie,production,2025/26,1500,90000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Malaisie,production,2026/27,1500,90000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Côte d’Ivoire,production,2021/22,1110,66600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Côte d’Ivoire,production,2022/23,1020,61200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Côte d’Ivoire,production,2023/24,1325,79500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Côte d’Ivoire,production,2024/25,650,39000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Côte d’Ivoire,production,2025/26,1300,78000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Côte d’Ivoire,production,2026/27,1300,78000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Costa Rica,production,2021/22,1215,72900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Costa Rica,production,2022/23,1100,66000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Costa Rica,production,2023/24,1158,69480,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Costa Rica,production,2024/25,1315,78900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Costa Rica,production,2025/26,1160,69600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Costa Rica,production,2026/27,1200,72000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Kenya,production,2021/22,860,51600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Kenya,production,2022/23,750,45000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Kenya,production,2023/24,825,49500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Kenya,production,2024/25,950,57000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Kenya,production,2025/26,850,51000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Kenya,production,2026/27,950,57000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,production,2021/22,650,39000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,production,2022/23,700,42000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,production,2023/24,750,45000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,production,2024/25,900,54000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,production,2025/26,900,54000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,production,2026/27,900,54000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Papouasie-Nouvelle-Guinée,production,2021/22,775,46500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Papouasie-Nouvelle-Guinée,production,2022/23,875,52500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Papouasie-Nouvelle-Guinée,production,2023/24,980,58800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Papouasie-Nouvelle-Guinée,production,2024/25,790,47400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Papouasie-Nouvelle-Guinée,production,2025/26,800,48000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Papouasie-Nouvelle-Guinée,production,2026/27,800,48000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Salvador,production,2021/22,600,36000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Salvador,production,2022/23,550,33000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Salvador,production,2023/24,604,36240,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Salvador,production,2024/25,581,34860,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Salvador,production,2025/26,586,35160,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Salvador,production,2026/27,542,32520,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Laos,production,2021/22,385,23100,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Laos,production,2022/23,410,24600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Laos,production,2023/24,410,24600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Laos,production,2024/25,450,27000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Laos,production,2025/26,475,28500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Laos,production,2026/27,500,30000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Venezuela,production,2021/22,500,30000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Venezuela,production,2022/23,500,30000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Venezuela,production,2023/24,500,30000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Venezuela,production,2024/25,500,30000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Venezuela,production,2025/26,500,30000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Venezuela,production,2026/27,500,30000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,production,2021/22,450,27000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,production,2022/23,475,28500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,production,2023/24,450,27000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,production,2024/25,450,27000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,production,2025/26,450,27000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,production,2026/27,475,28500,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Équateur,production,2021/22,260,15600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Équateur,production,2022/23,354,21240,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Équateur,production,2023/24,370,22200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Équateur,production,2024/25,355,21300,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Équateur,production,2025/26,350,21000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Équateur,production,2026/27,350,21000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,production,2021/22,2161,129660,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,production,2022/23,2183,130980,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,production,2023/24,1999,119940,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,production,2024/25,1828,109680,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,production,2025/26,1865,111900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,production,2026/27,1925,115500,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,production,2021/22,165044,9902640,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,production,2022/23,164529,9871740,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,production,2023/24,169335,10160100,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,production,2024/25,176816,10608960,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,production,2025/26,178830,10729800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,production,2026/27,189667,11380020,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,exportations,2021/22,39685,2381100,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,exportations,2022/23,36145,2168700,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,exportations,2023/24,46750,2805000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,exportations,2024/25,44750,2685000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,exportations,2025/26,37870,2272200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,exportations,2026/27,49070,2944200,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,exportations,2021/22,29010,1740600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,exportations,2022/23,28340,1700400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,exportations,2023/24,24400,1464000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,exportations,2024/25,25200,1512000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,exportations,2025/26,28500,1710000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,exportations,2026/27,28950,1737000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,exportations,2021/22,12365,741900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,exportations,2022/23,10610,636600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,exportations,2023/24,11770,706200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,exportations,2024/25,13377,802620,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,exportations,2025/26,12810,768600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,exportations,2026/27,13400,804000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,exportations,2021/22,7428,445680,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,exportations,2022/23,7832,469920,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,exportations,2023/24,5355,321300,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,exportations,2024/25,7285,437100,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,exportations,2025/26,8842,530520,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,exportations,2026/27,8050,483000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,exportations,2021/22,4831,289860,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,exportations,2022/23,3910,234600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,exportations,2023/24,5630,337800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,exportations,2024/25,7430,445800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,exportations,2025/26,6965,417900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,exportations,2026/27,7130,427800,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,exportations,2021/22,5850,351000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,exportations,2022/23,6250,375000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,exportations,2023/24,6300,378000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,exportations,2024/25,6350,381000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,exportations,2025/26,6700,402000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ouganda,exportations,2026/27,6830,409800,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,exportations,2021/22,7258,435480,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,exportations,2022/23,6420,385200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,exportations,2023/24,6906,414360,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,exportations,2024/25,6165,369900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,exportations,2025/26,6026,361560,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,exportations,2026/27,6219,373140,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,exportations,2021/22,4492,269520,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,exportations,2022/23,4705,282300,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,exportations,2023/24,5064,303840,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,exportations,2024/25,5450,327000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,exportations,2025/26,5600,336000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,exportations,2026/27,5700,342000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,exportations,2021/22,4650,279000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,exportations,2022/23,5310,318600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,exportations,2023/24,4718,283080,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,exportations,2024/25,4960,297600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,exportations,2025/26,5030,301800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Honduras,exportations,2026/27,5503,330180,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,exportations,2021/22,4065,243900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,exportations,2022/23,3325,199500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,exportations,2023/24,4003,240180,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,exportations,2024/25,3908,234480,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,exportations,2025/26,4546,272760,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Pérou,exportations,2026/27,4554,273240,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,exportations,2021/22,23949,1436940,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,exportations,2022/23,21852,1311120,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,exportations,2023/24,22578,1354680,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,exportations,2024/25,22871,1372260,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,exportations,2025/26,23053,1383180,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,exportations,2026/27,23468,1408080,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,exportations,2021/22,143583,8614980,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,exportations,2022/23,134699,8081940,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,exportations,2023/24,143474,8608440,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,exportations,2024/25,147746,8864760,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,exportations,2025/26,145942,8756520,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,exportations,2026/27,158874,9532440,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,consommation intérieure,2021/22,41890,2513400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,consommation intérieure,2022/23,44497,2669820,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,consommation intérieure,2023/24,39613,2376780,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,consommation intérieure,2024/25,41236,2474160,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,consommation intérieure,2025/26,41570,2494200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Union européenne,consommation intérieure,2026/27,42500,2550000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+États-Unis,consommation intérieure,2021/22,26708,1602480,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+États-Unis,consommation intérieure,2022/23,24623,1477380,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+États-Unis,consommation intérieure,2023/24,23545,1412700,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+États-Unis,consommation intérieure,2024/25,26145,1568700,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+États-Unis,consommation intérieure,2025/26,25550,1533000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+États-Unis,consommation intérieure,2026/27,26950,1617000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,consommation intérieure,2021/22,22340,1340400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,consommation intérieure,2022/23,22450,1347000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,consommation intérieure,2023/24,22160,1329600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,consommation intérieure,2024/25,21970,1318200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,consommation intérieure,2025/26,22280,1336800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Brésil,consommation intérieure,2026/27,22390,1343400,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Japon,consommation intérieure,2021/22,7210,432600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Japon,consommation intérieure,2022/23,6886,413160,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Japon,consommation intérieure,2023/24,6996,419760,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Japon,consommation intérieure,2024/25,6528,391680,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Japon,consommation intérieure,2025/26,6653,399180,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Japon,consommation intérieure,2026/27,6900,414000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,consommation intérieure,2021/22,4920,295200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,consommation intérieure,2022/23,5280,316800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,consommation intérieure,2023/24,5765,345900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,consommation intérieure,2024/25,5893,353580,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,consommation intérieure,2025/26,6420,385200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Chine,consommation intérieure,2026/27,6750,405000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,consommation intérieure,2021/22,7190,431400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,consommation intérieure,2022/23,6465,387900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,consommation intérieure,2023/24,6590,395400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,consommation intérieure,2024/25,6190,371400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,consommation intérieure,2025/26,6525,391500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Philippines,consommation intérieure,2026/27,6725,403500,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Canada,consommation intérieure,2021/22,5330,319800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Canada,consommation intérieure,2022/23,5110,306600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Canada,consommation intérieure,2023/24,4980,298800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Canada,consommation intérieure,2024/25,5085,305100,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Canada,consommation intérieure,2025/26,5050,303000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Canada,consommation intérieure,2026/27,5100,306000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,consommation intérieure,2021/22,3364,201840,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,consommation intérieure,2022/23,3430,205800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,consommation intérieure,2023/24,3500,210000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,consommation intérieure,2024/25,4000,240000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,consommation intérieure,2025/26,4500,270000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Éthiopie,consommation intérieure,2026/27,5000,300000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,consommation intérieure,2021/22,3200,192000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,consommation intérieure,2022/23,3200,192000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,consommation intérieure,2023/24,3900,234000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,consommation intérieure,2024/25,4800,288000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,consommation intérieure,2025/26,4900,294000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Viêt Nam,consommation intérieure,2026/27,5000,300000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Royaume-Uni,consommation intérieure,2021/22,3985,239100,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Royaume-Uni,consommation intérieure,2022/23,3980,238800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Royaume-Uni,consommation intérieure,2023/24,4190,251400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Royaume-Uni,consommation intérieure,2024/25,4495,269700,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Royaume-Uni,consommation intérieure,2025/26,4570,274200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Royaume-Uni,consommation intérieure,2026/27,4850,291000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,consommation intérieure,2021/22,4750,285000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,consommation intérieure,2022/23,4771,286260,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,consommation intérieure,2023/24,4775,286500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,consommation intérieure,2024/25,4873,292380,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,consommation intérieure,2025/26,4810,288600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Indonésie,consommation intérieure,2026/27,4830,289800,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Russie,consommation intérieure,2021/22,4055,243300,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Russie,consommation intérieure,2022/23,4250,255000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Russie,consommation intérieure,2023/24,4250,255000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Russie,consommation intérieure,2024/25,4450,267000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Russie,consommation intérieure,2025/26,4575,274500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Russie,consommation intérieure,2026/27,4800,288000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Corée du Sud,consommation intérieure,2021/22,3405,204300,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Corée du Sud,consommation intérieure,2022/23,3175,190500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Corée du Sud,consommation intérieure,2023/24,3350,201000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Corée du Sud,consommation intérieure,2024/25,3365,201900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Corée du Sud,consommation intérieure,2025/26,3200,192000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Corée du Sud,consommation intérieure,2026/27,3400,204000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,consommation intérieure,2021/22,2850,171000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,consommation intérieure,2022/23,3035,182100,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,consommation intérieure,2023/24,3100,186000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,consommation intérieure,2024/25,3100,186000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,consommation intérieure,2025/26,3160,189600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Mexique,consommation intérieure,2026/27,3240,194400,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Australie,consommation intérieure,2021/22,2305,138300,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Australie,consommation intérieure,2022/23,2135,128100,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Australie,consommation intérieure,2023/24,2090,125400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Australie,consommation intérieure,2024/25,2740,164400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Australie,consommation intérieure,2025/26,2535,152100,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Australie,consommation intérieure,2026/27,2650,159000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,consommation intérieure,2021/22,2145,128700,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,consommation intérieure,2022/23,2150,129000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,consommation intérieure,2023/24,2225,133500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,consommation intérieure,2024/25,2149,128940,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,consommation intérieure,2025/26,2200,132000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Colombie,consommation intérieure,2026/27,2200,132000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Algérie,consommation intérieure,2021/22,2090,125400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Algérie,consommation intérieure,2022/23,2050,123000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Algérie,consommation intérieure,2023/24,1950,117000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Algérie,consommation intérieure,2024/25,2050,123000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Algérie,consommation intérieure,2025/26,2050,123000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Algérie,consommation intérieure,2026/27,2050,123000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Turquie,consommation intérieure,2021/22,1285,77100,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Turquie,consommation intérieure,2022/23,1590,95400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Turquie,consommation intérieure,2023/24,1545,92700,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Turquie,consommation intérieure,2024/25,1820,109200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Turquie,consommation intérieure,2025/26,1750,105000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Turquie,consommation intérieure,2026/27,1925,115500,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,consommation intérieure,2021/22,875,52500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,consommation intérieure,2022/23,900,54000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,consommation intérieure,2023/24,1250,75000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,consommation intérieure,2024/25,1150,69000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,consommation intérieure,2025/26,1575,94500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Inde,consommation intérieure,2026/27,1580,94800,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Arabie saoudite,consommation intérieure,2021/22,1140,68400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Arabie saoudite,consommation intérieure,2022/23,1380,82800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Arabie saoudite,consommation intérieure,2023/24,1375,82500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Arabie saoudite,consommation intérieure,2024/25,1540,92400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Arabie saoudite,consommation intérieure,2025/26,1350,81000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Arabie saoudite,consommation intérieure,2026/27,1450,87000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Suisse,consommation intérieure,2021/22,1185,71100,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Suisse,consommation intérieure,2022/23,1160,69600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Suisse,consommation intérieure,2023/24,1094,65640,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Suisse,consommation intérieure,2024/25,1215,72900,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Suisse,consommation intérieure,2025/26,1200,72000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Suisse,consommation intérieure,2026/27,1300,78000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Égypte,consommation intérieure,2021/22,450,27000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Égypte,consommation intérieure,2022/23,900,54000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Égypte,consommation intérieure,2023/24,650,39000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Égypte,consommation intérieure,2024/25,1175,70500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Égypte,consommation intérieure,2025/26,1175,70500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Égypte,consommation intérieure,2026/27,1275,76500,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ukraine,consommation intérieure,2021/22,1300,78000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ukraine,consommation intérieure,2022/23,1090,65400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ukraine,consommation intérieure,2023/24,1100,66000,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ukraine,consommation intérieure,2024/25,1070,64200,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ukraine,consommation intérieure,2025/26,1110,66600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Ukraine,consommation intérieure,2026/27,1150,69000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,consommation intérieure,2021/22,725,43500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,consommation intérieure,2022/23,730,43800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,consommation intérieure,2023/24,880,52800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,consommation intérieure,2024/25,930,55800,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,consommation intérieure,2025/26,925,55500,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Thaïlande,consommation intérieure,2026/27,1125,67500,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Maroc,consommation intérieure,2021/22,990,59400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Maroc,consommation intérieure,2022/23,805,48300,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Maroc,consommation intérieure,2023/24,840,50400,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Maroc,consommation intérieure,2024/25,960,57600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Maroc,consommation intérieure,2025/26,910,54600,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Maroc,consommation intérieure,2026/27,950,57000,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,consommation intérieure,2021/22,12189,731340,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,consommation intérieure,2022/23,12712,762720,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,consommation intérieure,2023/24,12231,733860,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,consommation intérieure,2024/25,12832,769920,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,consommation intérieure,2025/26,12916,774960,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Autres pays,consommation intérieure,2026/27,13646,818760,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,consommation intérieure,2021/22,167876,10072560,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,consommation intérieure,2022/23,168754,10125240,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,consommation intérieure,2023/24,163944,9836640,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,consommation intérieure,2024/25,171761,10305660,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,consommation intérieure,2025/26,173459,10407540,estimation USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
+Total mondial,consommation intérieure,2026/27,179736,10784160,prévision USDA,"USDA FAS, Coffee: World Markets and Trade (juillet 2026)",https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf
