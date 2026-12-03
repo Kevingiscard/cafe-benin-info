@@ -31,7 +31,7 @@ Le dépôt GitHub et sa branche `main` sont la source de vérité du code. Le si
 - scripts/ et tests/ : validation, accessibilité, SEO, sécurité, liens et tests du projet.
 - docs/ : authentification réelle, procédures d’exploitation et limites connues.
 
-Le site de `main` est statique. Il ne crée pas de compte visiteur, n’utilise pas de base de données ou d’API métier, et ne demande aucune variable d’environnement. Le service worker `sw.js` construit sa portée à partir de l’enregistrement du navigateur ; sur le domaine EdgeOne actuel, vérifier que son scope est bien la racine du site. La première installation et le premier remplissage du cache nécessitent une connexion ; les ressources non consultées et les polices externes peuvent ne pas être disponibles hors ligne.
+Le site de `main` est statique. Il ne crée pas de compte visiteur, n’utilise pas de base de données ou d’API métier, et ne demande aucune variable d’environnement. Le service worker `sw.js` construit sa portée à partir de l’enregistrement du navigateur ; sur le domaine Cloudflare Pages, son scope est la racine du site. La première installation et le premier remplissage du cache nécessitent une connexion ; les ressources non consultées et les polices externes peuvent ne pas être disponibles hors ligne.
 
 LiteRT n’est pas encore activé dans le navigateur : l’intégration Android native via Google Play Services et l’inférence web sont deux voies techniques distinctes. Aucun modèle lourd n’est téléchargé sans action du visiteur.
 
@@ -49,9 +49,9 @@ Pour vérifier les sources externes séparément : npm run check:links:external.
 
 ## Publication et synchronisation
 
-Le workflow `.github/workflows/pages-deploy.yml` valide le site après chaque push sur `main` avec `npm run verify`. Malgré son ancien nom, ce workflow ne publie pas le site : il ne contient aucune étape de déploiement. La production publique est l’instance Tencent Cloud EdgeOne. Vérifier dans la console EdgeOne la source d’origine, la règle de mise à jour, le dernier déploiement et le résultat du build avant de considérer la synchronisation automatique comme opérationnelle.
+Le workflow `.github/workflows/pages-deploy.yml` valide le site après chaque push sur `main` avec `npm run verify`. Malgré son ancien nom, ce workflow ne publie pas le site : il ne contient aucune étape de déploiement. La production publique est Cloudflare Pages (https://cafe-benin.pages.dev), publiée par déploiement direct. La copie Tencent Cloud EdgeOne est historique et n’est pas la production.
 
-Le 28 novembre 2026, les copies Vercel (cafe-benin-info.vercel.app) et GitHub Pages (kevingiscard.github.io/cafe-benin-info) ont été supprimées à la demande du propriétaire. Ces deux anciennes adresses renvoient maintenant 404. Le seul lien officiel est https://cafe-benin-info.edgeone.dev/.
+Le 28 novembre 2026, les copies Vercel (cafe-benin-info.vercel.app) et GitHub Pages (kevingiscard.github.io/cafe-benin-info) ont été supprimées à la demande du propriétaire. Ces deux anciennes adresses renvoient maintenant 404. Le seul lien officiel est https://cafe-benin.pages.dev/ (Cloudflare Pages).
 
 ## Documentation
 
