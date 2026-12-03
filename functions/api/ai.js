@@ -1,5 +1,5 @@
-// Réponse automatique IA gratuite avec bascule : Cloudflare Workers AI -> Groq -> Z.ai -> repli (aucune réponse).
-// Clés éventuelles en secrets du projet Pages : GROQ_API_KEY, ZAI_API_KEY. Jamais dans le code.
+// Réponse automatique IA gratuite avec bascule : Cloudflare Workers AI -> Groq -> repli (aucune réponse).
+// Clés éventuelles en secrets du projet Pages : GROQ_API_KEY. Jamais dans le code.
 const SYSTEM = "Tu es l'assistant du site Café Bénin (portail documentaire sur le café, surtout au Bénin et en Afrique de l'Ouest). Réponds en français, en 4 phrases maximum, de façon simple. Ne donne aucun prix, aucune quantité précise, aucune zone ni aucun chiffre que tu ne connais pas avec certitude. Si tu n'es pas sûr, dis-le et invite à envoyer la question à l'équipe. Ne donne aucun conseil médical. Ne demande aucune donnée personnelle.";
 const CF_MODELS = ['@cf/meta/llama-3.1-8b-instruct', '@cf/meta/llama-3.2-3b-instruct'];
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' } });
@@ -18,7 +18,7 @@ async function viaCF(env, q) {
 }
 async function viaOpenAI(url, key, model, q, provider) {
   if (!key) throw new Error('no-key');
-  const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + key }, body: JSON.stringify({ model, messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: q }], max_tokens: 300, temperature: 0.3 }) });
+  const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: 'Bearer ' + key }, body: JSON.stringify({ model, messages: [{ role: 'system', content: SYSTEM }, { role: 'user', content: q }], max_tokens: 800, temperature: 0.3, ...(provider === 'groq' ? { reasoning_effort: 'low' } : {}) }) });
   if (!r.ok) throw new Error(provider + ':' + r.status);
   const d = await r.json();
   const t = d && d.choices && d.choices[0] && d.choices[0].message && d.choices[0].message.content;
@@ -34,7 +34,6 @@ export async function onRequestPost({ request, env }) {
   const chain = [
     () => viaCF(env, q),
     () => viaOpenAI('https://api.groq.com/openai/v1/chat/completions', env.GROQ_API_KEY, 'openai/gpt-oss-20b', q, 'groq'),
-    () => viaOpenAI('https://api.z.ai/api/paas/v4/chat/completions', env.ZAI_API_KEY, 'glm-4.7-flash', q, 'zai'),
   ];
   for (const f of chain) { try { return json(await f()); } catch (_) {} }
   return json({ answer: null, fallback: true });
