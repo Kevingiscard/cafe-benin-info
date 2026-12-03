@@ -82,7 +82,7 @@ const foot = `<footer class="footer">
   <div class="container footer-grid">
     <div><a class="brand" href="index.html"><span class="brand-mark">C</span><span>Café Bénin</span></a><p class="muted">Atlas documentaire francophone du café, de la plante à la tasse.</p></div>
     <div><p><a href="explorer.html">Explorer</a> · <a href="benin.html">Dossier Bénin</a> · <a href="outils.html">Outils</a> · <a href="dictionnaire.html">Dictionnaire</a></p><p><a href="observatoire.html">Observatoire</a> · <a href="sources.html">Sources</a></p><p><a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="cgu.html">CGU</a></p></div>
-    <p class="muted">© <span id="year"></span> Café Bénin · Projet documentaire porté par Kevin Giscard.</p>
+    <p class="muted">© <span id="year"></span> Café Bénin · Projet documentaire porté par l’équipe Café Bénin.</p>
   </div>
 </footer>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
@@ -167,7 +167,6 @@ function renderBenin() {
   <h1>Le café au Bénin.</h1>
   <p class="lead">Une page structurée pour distinguer ce qui est établi, ce qui est historique et ce qui reste à documenter. Aucun chiffre local n’est publié sans source datée et vérifiable.</p>
   <section class="essential" id="benin-etat"><h2>État des preuves</h2><p>Cette version ne prétend pas décrire une production actuelle, des zones caféières ou une filière organisée. Le dossier est ouvert, évolutif et méthodologiquement prudent.</p></section>
-  <section class="essential" id="benin-projet"><h2>Document de travail lié</h2><p>Plan d’action stratégique pour un commerce de café à Cotonou, importé tel quel du document de Kevin (sources et chiffres non revérifiés par le site) : <a href="projet-cotonou.html">lire le plan d’action Cotonou</a>.</p></section>
   <section id="benin-details"><h2>Approfondir</h2><p class="muted small">Touchez un titre pour ouvrir ou fermer la rubrique.</p>
 ${acc('Ce que disent les sources (mise à jour du 20 novembre 2026)', `<p class="muted">Chaque donnée porte sa source, son année et son périmètre.</p>
 <h3>Historique de production (OIC, 2015)</h3><p>Production moyenne du Bénin : 18 000 sacs de 60 kg dans les années 1970, 33 000 dans les années 1980 (environ 1 980 t, calcul du site), puis aucune production enregistrée dans les années 1990, 2000 et en 2013/14 (estimation). Source : ${a(ICO, 'OIC, ICC-114-5 (2015), annexe, tableau 1')}.</p>
