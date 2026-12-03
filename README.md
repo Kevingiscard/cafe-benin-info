@@ -6,7 +6,7 @@ Une encyclopédie documentaire francophone consacrée au café, de la plante à 
 
 **Site officiel (lien unique) :** https://cafe-benin.pages.dev/
 
-Le dépôt GitHub et sa branche `main` sont la source de vérité du code. Le site public est servi sur Cloudflare Pages à l’adresse ci-dessus ; c’est la seule adresse officielle. L’ancienne adresse Vercel redirige vers elle de façon permanente (vercel.json). Une copie historique existe sur Tencent Cloud EdgeOne (cafe-benin-info.edgeone.dev) ; elle n’est pas un lien officiel. Le workflow GitHub Actions décrit plus bas exécute les contrôles qualité ; la publication se fait par déploiement Cloudflare Pages.
+Le dépôt GitHub et sa branche `main` sont la source de vérité du code. Le site public est servi sur Cloudflare Pages à l’adresse ci-dessus ; c’est la seule adresse officielle. Les anciennes adresses Vercel et GitHub Pages ont été supprimées (voir plus bas). Une copie historique existe sur Tencent Cloud EdgeOne (cafe-benin-info.edgeone.dev) ; elle n’est pas un lien officiel. Le workflow GitHub Actions décrit plus bas exécute les contrôles qualité ; la publication se fait par déploiement Cloudflare Pages.
 
 ## Ce que le site permet de faire
 
@@ -51,7 +51,7 @@ Pour vérifier les sources externes séparément : npm run check:links:external.
 
 Le workflow `.github/workflows/pages-deploy.yml` valide le site après chaque push sur `main` avec `npm run verify`. Malgré son ancien nom, ce workflow ne publie pas le site : il ne contient aucune étape de déploiement. La production publique est Cloudflare Pages (https://cafe-benin.pages.dev), publiée par déploiement direct. La copie Tencent Cloud EdgeOne est historique et n’est pas la production.
 
-Le 28 novembre 2026, les copies Vercel (cafe-benin-info.vercel.app) et GitHub Pages (kevingiscard.github.io/cafe-benin-info) ont été supprimées à la demande du propriétaire. Ces deux anciennes adresses renvoient maintenant 404. Le seul lien officiel est https://cafe-benin.pages.dev/ (Cloudflare Pages).
+Le 28 novembre 2026, les copies Vercel (cafe-benin-info.vercel.app) et GitHub Pages ont été supprimées à la demande du propriétaire. Ces deux anciennes adresses renvoient maintenant 404. Le seul lien officiel est https://cafe-benin.pages.dev/ (Cloudflare Pages).
 
 ## Documentation
 
