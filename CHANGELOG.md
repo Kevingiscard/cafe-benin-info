@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-03 — Retrait de la partie commerciale
+- À la demande de l'éditeur : pages Soutenir, Offres et services, Politique de contributions et Professionnels supprimées (redirections 301 vers l'accueil). Bouton Ko-fi retiré de toutes les pages, du pied de page, du sitemap et de la recherche. Textes juridiques mis à jour. Contenu encyclopédique inchangé.
+
 ## 2026-12-02 — Mesure d'audience Umami (facultative)
 - Umami (sans cookie, données dans l'Union européenne) s'ajoute à GoatCounter. Même règle : rien n'est chargé sans « Autoriser la mesure », ni avec « Ne pas me suivre ». Politique de confidentialité, bandeau et en-têtes de sécurité mis à jour.
 
