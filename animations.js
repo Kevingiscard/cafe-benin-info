@@ -43,13 +43,6 @@
     }
   }
 
-  // Chiffres clés qui montent (valeur finale lue par les lecteurs d'écran)
-  document.querySelectorAll('.hero-meta strong').forEach(n => {
-    const end = parseInt(n.textContent, 10); if (!end || end > 100000) return;
-    n.setAttribute('aria-label', String(end));
-    let t0 = 0; const dur = 1400;
-    const step = t => { if (!t0) t0 = t; const k = Math.min(1, (t - t0) / dur); n.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); else n.textContent = end; };
-    setTimeout(() => requestAnimationFrame(step), 500);
-  });
+  // Chiffres clés : valeur finale affichée tout de suite (plus de compte à rebours depuis 0, que les robots et captures lisaient comme « 0 »).
   const cta = document.querySelector('.hero .btn.primary'); if (cta) cta.classList.add('cb-pulse');
 })();
