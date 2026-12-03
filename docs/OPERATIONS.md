@@ -32,7 +32,7 @@ Les workflows de validation ne reçoivent que contents: read. Le workflow Pages 
 
 ## Unifier l’ancienne adresse Vercel
 
-Le fichier vercel.json redirige toutes les routes de l’ancien domaine Vercel vers le site officiel GitHub Pages. Pour que cette redirection et les prochaines mises à jour fonctionnent, le projet Vercel doit être relié à Kevingiscard/cafe-benin-info, avec main comme branche de production et la racine du dépôt comme répertoire. Cette association n’a pas pu être confirmée depuis la connexion Vercel disponible.
+Le fichier vercel.json redirige toutes les routes de l’ancien domaine Vercel vers le site officiel GitHub Pages. Pour que cette redirection et les prochaines mises à jour fonctionnent, le projet Vercel doit être relié à cafebenin/cafe-benin-info, avec main comme branche de production et la racine du dépôt comme répertoire. Cette association n’a pas pu être confirmée depuis la connexion Vercel disponible.
 
 Une fois l’association faite, tout commit fusionné sur main republiera GitHub Pages et déclenchera le déploiement Vercel; la règle de redirection présentera alors une seule adresse publique.
 
