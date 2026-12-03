@@ -13,7 +13,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 // Compteurs calculés depuis les sources du site — ne pas coder en dur (dérive constatée le 21 nov. 2026 : l'accueil affichait 254+/5 alors que le dictionnaire en comptait 310 et les outils 13)
 const DICT_TERMS = fs.readFileSync('dictionary-v4.js', 'utf8').split('\n').filter(l => l.startsWith("['")).length;
 const TOOLS_COUNT = (fs.readFileSync('outils.html', 'utf8').match(/class="tool-doc"/g) || []).length;
-const nav = [['explorer.html','Explorer'],['benin.html','Dossier Bénin'],['observatoire.html','Observatoire'],['professionnels.html','Professionnels'],['outils.html','Outils'],['dictionnaire.html','Dictionnaire'],['sources.html','Sources']];
+const nav = [['explorer.html','Explorer'],['benin.html','Dossier Bénin'],['observatoire.html','Observatoire'],['outils.html','Outils'],['dictionnaire.html','Dictionnaire'],['sources.html','Sources']];
 const head = ({ title, desc, url, image, extra = '' }) => `<!doctype html>
 <html lang="fr">
 <head>
@@ -61,7 +61,6 @@ ${nav.map(([h, l]) => `      <a href="${h}">${l}</a>`).join('\n')}
   <a class="mobile-link" href="explorer.html">Explorer les chapitres</a>
   <a class="mobile-link" href="benin.html">Dossier Bénin</a>
   <a class="mobile-link" href="observatoire.html">Observatoire des données</a>
-  <a class="mobile-link" href="professionnels.html">Espace professionnel</a>
   <a class="mobile-link" href="outils.html">Outils pratiques</a>
   <a class="mobile-link" href="dictionnaire.html">Dictionnaire</a>
   <a class="mobile-link" href="sources.html">Sources et contribuer</a>
@@ -82,10 +81,10 @@ ${nav.map(([h, l]) => `      <a href="${h}">${l}</a>`).join('\n')}
 const foot = `<footer class="footer">
   <div class="container footer-grid">
     <div><a class="brand" href="index.html"><span class="brand-mark">C</span><span>Café Bénin</span></a><p class="muted">Atlas documentaire francophone du café, de la plante à la tasse.</p></div>
-    <div><p><a href="explorer.html">Explorer</a> · <a href="benin.html">Dossier Bénin</a> · <a href="outils.html">Outils</a> · <a href="dictionnaire.html">Dictionnaire</a></p><p><a href="observatoire.html">Observatoire</a> · <a href="professionnels.html">Professionnels</a> · <a href="sources.html">Sources</a></p><p><a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="cgu.html">CGU</a></p></div>
+    <div><p><a href="explorer.html">Explorer</a> · <a href="benin.html">Dossier Bénin</a> · <a href="outils.html">Outils</a> · <a href="dictionnaire.html">Dictionnaire</a></p><p><a href="observatoire.html">Observatoire</a> · <a href="sources.html">Sources</a></p><p><a href="confidentialite.html">Confidentialité</a> · <a href="mentions-legales.html">Mentions légales</a> · <a href="cgu.html">CGU</a></p></div>
     <p class="muted">© <span id="year"></span> Café Bénin · Projet documentaire porté par Kevin Giscard.</p>
   </div>
-<div class="container support-row"><p><a class="support-link" href="https://ko-fi.com/cafebenin" target="_blank" rel="noopener noreferrer">Soutenir Café Bénin</a></p></div></footer>
+</footer>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <script src="dictionary-v4.js" defer></script>
 <script src="local-assistant.js" defer></script>
@@ -228,7 +227,7 @@ const featured = ['histoire', 'botanique', 'torrefaction', 'afrique'];
 const tileHtml = c => `      <a class="tile" id="${idMap[c.slug]}" href="chapitre-${c.slug}.html"><img src="img/${c.img}-700.webp" width="700" height="394" alt="${esc(c.alt)}" loading="lazy" decoding="async"><span class="tile-text"><small>${c.n} · ${esc(c.tag)}</small><b>${esc(c.title)}</b><span class="tile-desc">${esc(c.short)}</span></span></a>`;
 const tiles = chapters.filter(c => featured.includes(c.slug)).map(tileHtml).join('\n');
 const rows = chapters.filter(c => !featured.includes(c.slug)).map(c => `        <a class="row" id="${idMap[c.slug]}" href="chapitre-${c.slug}.html"><img src="img/${c.img}-700.webp" width="700" height="394" alt="${esc(c.alt)}" loading="lazy" decoding="async"><span><small>${c.n} · ${esc(c.tag)}</small><b>${esc(c.title)}</b></span></a>`).join('\n');
-const moreItems = [['benin.html','Dossier Bénin','Sources, repères et données à confirmer.'],['observatoire.html','Observatoire','Indicateurs, unités, périodes et limites.'],['outils.html','Laboratoire','Calculateur, guide d’infusion, roue aromatique.'],['dictionnaire.html','Dictionnaire',`${DICT_TERMS} termes classés en catégories.`],['professionnels.html','Professionnels','Acteurs et lieux du café.'],['sources.html','Sources et contribuer','Méthode, crédits, formulaire de contribution.']];
+const moreItems = [['benin.html','Dossier Bénin','Sources, repères et données à confirmer.'],['observatoire.html','Observatoire','Indicateurs, unités, périodes et limites.'],['outils.html','Laboratoire','Calculateur, guide d’infusion, roue aromatique.'],['dictionnaire.html','Dictionnaire',`${DICT_TERMS} termes classés en catégories.`],['sources.html','Sources et contribuer','Méthode, crédits, formulaire de contribution.']];
 const more = moreItems.map(([h, t, d]) => `      <a class="chip big" href="${h}" title="${esc(d)}"${t.startsWith('Sources') ? ' id="sources"' : ''}${t === 'Dictionnaire' ? ' id="dictionnaire"' : ''}>${t}</a>`).join('\n');
 const botHome = `<section class="band" id="cafebot" aria-labelledby="bot-title">
   <div class="container">
