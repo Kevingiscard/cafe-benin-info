@@ -1,6 +1,6 @@
 BRIEF TECHNIQUE — CAFÉ BÉNIN INFO
 
-Dépôt : https://github.com/Kevingiscard/cafe-benin-info
+Dépôt : https://github.com/cafebenin/cafe-benin-info
 Site GitHub Pages : https://cafe-benin-info.edgeone.dev/
 Site miroir Vercel déclaré : https://cafe-benin-info.vercel.app/
 Branche principale : main
@@ -37,7 +37,7 @@ PRÉCAUTIONS
 - Faire une sauvegarde logique via branche et commits propres avant changements significatifs.
 - Éviter les refontes inutiles ; corriger par priorité : blocage/crash, fonctionnalités, sécurité, accessibilité, performances, SEO, qualité visuelle.
 - Ne pas supprimer de contenu/fichier sans prouver qu’il est obsolète.
-- Le dossier `umami/` (projet de restaurant distinct, sans lien avec le site) a été supprimé le 20 novembre 2026 à la demande de Kevin.
+- Le dossier `umami/` (projet de restaurant distinct, sans lien avec le site) a été supprimé le 20 novembre 2026 à la demande de l’éditeur.
 - Ne pas déclarer « tout est corrigé » sans tests et vérification en production.
 
 LIVRABLES ATTENDUS
