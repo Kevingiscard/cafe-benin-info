@@ -20,6 +20,17 @@
     btn.setAttribute('aria-expanded', 'false');
     wrap.append(mk('p', { class: 'muted small' }, 'Vous pouvez envoyer cette question à l’équipe Café Bénin, qui répondra par e-mail.'), btn);
     bubble.append(wrap);
+    // Réponse automatique facultative (IA gratuite, bascule serveur). Aucune donnée personnelle envoyée.
+    if (question.length >= 5) {
+      const note = mk('p', { class: 'muted small', role: 'status' }, 'Recherche d’une réponse automatique…');
+      bubble.insertBefore(note, wrap);
+      fetch('/api/ai', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ q: question.slice(0, MAX) }) })
+        .then(r => (r.ok ? r.json() : null))
+        .then(d => {
+          if (d && d.answer) { note.textContent = 'Réponse automatique (IA, peut contenir des erreurs, à vérifier) : ' + d.answer; note.className = 'ai-answer'; }
+          else note.remove();
+        }).catch(() => note.remove());
+    }
     btn.addEventListener('click', () => {
       btn.setAttribute('aria-expanded', 'true'); btn.hidden = true;
       const started = Date.now();
