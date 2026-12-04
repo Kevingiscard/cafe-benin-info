@@ -1,0 +1,21 @@
+/* Menu unique : cinq portes, identique sur toutes les pages */
+.nav-links .nav-group{position:relative}
+.nav-links .nav-group>summary,.mobile-group>summary{list-style:none;cursor:pointer;font-weight:600}
+.nav-links .nav-group>summary::-webkit-details-marker,.mobile-group>summary::-webkit-details-marker{display:none}
+.nav-links .nav-group>summary{padding:.35rem 0;border-bottom:2px solid transparent;color:var(--text);white-space:nowrap}
+.nav-links .nav-group>summary::after{content:" ▾";font-size:.8em}
+.nav-links .nav-group[open]>summary,.nav-links .nav-group>summary:hover{border-color:var(--accent)}
+.nav-links .nav-group-panel{position:absolute;top:calc(100% + 10px);left:-12px;min-width:250px;display:flex;flex-direction:column;gap:2px;padding:.6rem;background:var(--surface,#fffdf8);border:1px solid var(--border,#d9cbb7);border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.16);z-index:900}
+.nav-links .nav-group-panel a{padding:.55rem .7rem;border:0;border-radius:8px;white-space:nowrap;font-weight:500;color:var(--text)}
+.nav-links .nav-group-panel a:hover,.nav-links .nav-group-panel a:focus-visible{background:var(--surface-2,#efe6d8)}
+.nav-links a[aria-current="page"]{border-color:var(--accent)}
+.nav-links .nav-group-panel a[aria-current="page"]{background:var(--surface-2,#efe6d8);font-weight:700}
+.nav-links .nav-group>summary:focus-visible,.mobile-group>summary:focus-visible{outline:3px solid var(--focus,#0b57d0);outline-offset:3px}
+.mobile-group{border-bottom:1px solid var(--border,#d9cbb7)}
+.mobile-group>summary{padding:1rem .25rem;font-size:1.15rem;min-height:48px;display:flex;justify-content:space-between;align-items:center;color:var(--text)}
+.mobile-group>summary::after{content:"+";font-size:1.4rem}
+.mobile-group[open]>summary::after{content:"−"}
+.mobile-group-panel{display:flex;flex-direction:column;padding:0 0 .75rem .75rem}
+.mobile-group-panel .mobile-link{min-height:44px;display:flex;align-items:center;padding:.4rem .25rem;font-size:1rem}
+.mobile-nav a[aria-current="page"]{font-weight:700;color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.nav-links .nav-group-panel{transition:none}}
