@@ -1,42 +1,177 @@
-# DESIGN.md — Café Bénin
+---
+name: Café Bénin
+colors:
+  primary: "#24473a"
+  espresso: "#1b130e"
+  cream: "#f9f4ea"
+  paper: "#fffbf3"
+  surface: "#fffdf8"
+  text: "#221912"
+  text-secondary: "#cdbfae"
+  green-focus: "#1f5a45"
+  gold: "#d9a566"
+  gold-deep: "#b9884a"
+  clay: "#9c4f27"
+  line: "#e3d6c1"
+  on-accent: "#fffaf2"
+  on-dark: "#f6eee2"
+typography:
+  display:
+    fontFamily: Cormorant Garamond
+    fontSize: 34px
+    fontWeight: "600"
+    lineHeight: 40px
+    letterSpacing: -0.01em
+  headline:
+    fontFamily: Cormorant Garamond
+    fontSize: 26px
+    fontWeight: "600"
+    lineHeight: 32px
+  title:
+    fontFamily: DM Sans
+    fontSize: 22px
+    fontWeight: "600"
+    lineHeight: 28px
+  body:
+    fontFamily: DM Sans
+    fontSize: 17px
+    fontWeight: "400"
+    lineHeight: 27px
+  body-sm:
+    fontFamily: DM Sans
+    fontSize: 15px
+    fontWeight: "400"
+    lineHeight: 24px
+  label:
+    fontFamily: DM Sans
+    fontSize: 13px
+    fontWeight: "600"
+    lineHeight: 18px
+    letterSpacing: 0.01em
+rounded:
+  sm: 8px
+  md: 12px
+  DEFAULT: 18px
+  full: 9999px
+spacing:
+  base: 8px
+  xs: 4px
+  sm: 12px
+  md: 24px
+  lg: 40px
+  xl: 64px
+components:
+  page:
+    backgroundColor: "{colors.cream}"
+    textColor: "{colors.text}"
+    typography: "{typography.body}"
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.on-accent}"
+    typography: "{typography.label}"
+    rounded: "{rounded.DEFAULT}"
+    padding: "{spacing.sm}"
+  button-primary-hover:
+    backgroundColor: "{colors.green-focus}"
+    textColor: "{colors.on-accent}"
+  button-secondary:
+    backgroundColor: "{colors.gold}"
+    textColor: "{colors.espresso}"
+    typography: "{typography.label}"
+    rounded: "{rounded.DEFAULT}"
+    padding: "{spacing.sm}"
+  card:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.text}"
+    typography: "{typography.body}"
+    rounded: "{rounded.DEFAULT}"
+    padding: "{spacing.md}"
+  input-field:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.text}"
+    typography: "{typography.body-sm}"
+    rounded: "{rounded.md}"
+    padding: "{spacing.sm}"
+  badge:
+    backgroundColor: "{colors.gold}"
+    textColor: "{colors.espresso}"
+    typography: "{typography.label}"
+    rounded: "{rounded.full}"
+    padding: "{spacing.xs}"
+  badge-hover:
+    backgroundColor: "{colors.gold-deep}"
+    textColor: "{colors.espresso}"
+  link-accent:
+    textColor: "{colors.clay}"
+    typography: "{typography.body}"
+  divider:
+    backgroundColor: "{colors.line}"
+    height: 1px
+  caption:
+    textColor: "{colors.text-secondary}"
+    typography: "{typography.body-sm}"
+  footer:
+    backgroundColor: "{colors.espresso}"
+    textColor: "{colors.on-dark}"
+    typography: "{typography.body-sm}"
+    padding: "{spacing.lg}"
+---
 
-## Produit
+## Overview
 
-Café Bénin est un portail documentaire francophone sur le café, avec un centre de gravité au Bénin et en Afrique de l’Ouest. Les visiteurs viennent lire, comparer des preuves, apprendre une méthode et retrouver une source.
+Café Bénin est un site éditorial et chaleureux consacré au café du Bénin : terroir, recettes, santé, dictionnaire illustré. L'identité visuelle évoque une torréfaction artisanale premium : tons crème et espresso, vert forêt profond, doré torréfié. L'ambiance est celle d'un carnet de dégustation haut de gamme, pas d'un site marchand.
 
-## Mode des surfaces
+## Colors
 
-- **Read** : articles, dossiers, dictionnaire et sources privilégient la compréhension.
-- **Operate** : outils, calculateur, filtres et Observatoire privilégient la lisibilité et le retour immédiat.
-- **Experience** : la galerie et les images donnent une présence sensible au sujet sans transformer une illustration en preuve.
+La palette repose sur le trio crème, espresso, vert forêt, rehaussé d'un doré torréfié.
 
-## Direction
+- **Cream (#f9f4ea) et Paper (#fffbf3) :** fonds principaux, doux et chauds, jamais de blanc pur agressif.
+- **Espresso (#1b130e) :** textes forts, pieds de page, surfaces sombres du mode nuit.
+- **Primary, vert forêt (#24473a) :** couleur d'action principale (boutons, liens importants, focus #1f5a45).
+- **Gold (#d9a566) et Gold deep (#b9884a) :** accents, badges, soulignés, détails premium.
+- **Clay (#9c4f27) :** accent secondaire chaud, à utiliser avec parcimonie.
+- **Line (#e3d6c1) :** bordures discrètes sur fond clair.
 
-Un atlas éditorial chaleureux : fond brun presque noir, papier ivoire pour les zones de lecture, vert botanique pour les données et orange torréfaction pour les repères. La page doit évoquer un carnet de terrain édité, pas un tableau de bord générique.
+Le site a un mode sombre : fond espresso (#17110d/#1e1814), texte crème (#f6eee2), mêmes accents vert et doré éclaircis. Ne jamais introduire de bleu, violet ou néon : cela casserait l'identité torréfaction.
 
-## Règles visuelles
+## Typography
 
-1. Une hiérarchie principale par écran : titre, explication, action.
-2. Les données utilisent le vert botanique ; les repères de transformation utilisent l’orange ; ne pas colorer chaque élément.
-3. Les images documentaires montrent leur source ou leur licence ; les images générées disent explicitement qu’elles sont illustratives.
-4. Les cartes servent à regrouper une idée. Elles ne doivent pas remplacer une phrase ou une preuve.
-5. Les marges et la ligne de lecture sont régulières sur mobile comme sur grand écran.
-6. Une animation doit expliquer, confirmer ou guider. Elle ne doit jamais ralentir une action répétée.
+Deux familles seulement : **Cormorant Garamond** (titres, affichage éditorial) et **DM Sans** (texte courant, interface).
 
-## Tokens de référence
+- **Titres :** Cormorant Garamond, graisse 600, pour l'élégance éditoriale.
+- **Corps :** DM Sans 17px, interligne généreux (27px), largeur de lecture confortable.
+- **Labels et boutons :** DM Sans 13px semi-bold.
+- Pas de troisième police, pas de monospace : les chiffres restent en DM Sans.
 
-- Surface sombre : `#0b0a09`
-- Surface claire : `#f4eee4`
-- Texte principal : `#f7efe5`
-- Texte secondaire : `#b9aea2`
-- Accent botanique : `#496e5a`
-- Accent torréfaction : `#d58a4d`
-- Focus clavier : `#f0b66e`
-- Rayon petit : `12px`
-- Rayon carte : `18–22px`
-- Interaction courte : `160–240ms`
-- Courbe : `cubic-bezier(0.23, 1, 0.32, 1)`
+## Layout & Spacing
 
-## Contrôle avant publication
+- **Rythme de 8px** strict (xs 4, sm 12, md 24, lg 40, xl 64).
+- **Contenu centré**, largeur maximale d'environ 1180px.
+- Beaucoup d'espace blanc crème entre les sections ; jamais de blocs collés.
 
-Tester les parcours à 1440, 768 et 390 px. Vérifier le premier écran, les marges, les images, les crédits, les états hover/focus/active, le clavier, la préférence de mouvement réduit, les champs invalides, le menu mobile et les longues données de l’Observatoire.
+## Elevation & Depth
+
+- Profondeur légère : cartes sur surface #fffdf8 au-dessus du fond crème, séparées par la bordure #e3d6c1 plutôt que par des ombres lourdes.
+- Ombres éventuelles très diffuses, teintées espresso, jamais gris pur.
+
+## Shapes
+
+Langage arrondi et généreux, cohérent avec la chaleur artisanale.
+
+- **Rayon principal : 18px** (cartes, boutons, panneaux).
+- Badges en pill (9999px). Champs de formulaire en 12px.
+
+## Components
+
+### Buttons & Inputs
+
+Bouton principal vert forêt avec texte crème, survol vert focus. Bouton secondaire doré avec texte espresso. Champs sur fond paper, bordure line, rayon 12px.
+
+### Cards
+
+Cartes crème à rayon 18px, padding 24px, titre en Cormorant Garamond. Jamais de carte blanche pure sur fond blanc pur.
+
+## Do's and Don'ts
+
+- **Do :** crème, espresso, vert forêt, doré ; Cormorant Garamond pour les titres ; rayons 18px ; icônes dessinées chaleureuses.
+- **Don't :** bleu/violet corporate, néons, ombres dures, texte en capitales espacées, plus de deux polices.
